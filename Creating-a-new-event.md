@@ -8,6 +8,7 @@ Everytime you want to create a new event, you must use the following command:
 - Replace **(event-name)** with any name you desire.
 
 Example of the usage of the command:
+
 ![command usage](https://i.imgur.com/KdncZrv.png)
 
 You can also create the minigame files manually without the command, however by doing that you must ensure that you are putting all the necessary values inside the file, which is a problem you are not going to have if using the command.

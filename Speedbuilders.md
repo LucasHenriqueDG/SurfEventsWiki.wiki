@@ -13,7 +13,9 @@ A random build wil be shown for all the players, after that, they will have to t
 This game requires a special setup to work. After modifying the minigame file inside the games directory, you must use the following command to add the spawn locations:
 - **/speedbuilders (event-name) setuplocations**
 
-After that, you must go to the location the player is going to spawn **(make sure the distance is not greater than the radius + 5)**, and them, go to the center location corresponding to the building area for the player (see the image bellow):
+After that, you must go to the location the player is going to spawn **(make sure the distance is not greater than the radius + 5)**, and them, go to the center location corresponding to the building area for the player (see the example in the image bellow, the center location must be above the green terracota):
+
+![image](https://i.imgur.com/PyS0QXB.png)
 
 When you are finished, just type "done" on chat. Keep in mind that if there are more players than arenas when the game begins, the remaining players are going to be eliminated.
 

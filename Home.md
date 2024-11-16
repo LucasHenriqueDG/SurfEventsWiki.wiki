@@ -19,6 +19,8 @@ The minigames vary from more simple ones (like parkour and spleeg) to more compl
 
 In future updates, new minigames can and probably are going to be implemented, as well as new other features.
 
+**THE PREMIUM VERSION IS NOT RELEASED YET**
+
 ## Why a demo version ? ##
 
 I started developing this plugin for personal use, but end up changing my mind and moving towards to make the plugin available for others. You might ask why i am making only a demo version available.

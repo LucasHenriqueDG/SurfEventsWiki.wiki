@@ -24,6 +24,8 @@ where **(chest-type)** can be either **regular** or **center**
 The amount of items are going to be considered, so if you have 64 arrows in a single slot of your inventory when using the command, the chest will be able to generate a loot with 64 arrows.
 You can separate the items in different ammounts, just like the image bellow:
 
+![loot example](https://i.imgur.com/rESqdG7.png)
+
 You can use the command **multiple times**, which means you are not limited to your inventory size to add the loot items. If you have added something you want to remove, you gonna need to delete the file and them create a new loot.
 
 ### Restoring the map ###

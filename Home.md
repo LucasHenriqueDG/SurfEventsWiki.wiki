@@ -1,3 +1,5 @@
+![banner](https://i.imgur.com/sTBItG4.png)
+
 Here you can learn how to setup your SurfEvents plugin.
 
 Make sure to follow the steps correctly, since **some minigames have some special configuration required** to be able to run.

@@ -1,0 +1,17 @@
+### MiniMessage support ###
+
+You can choose to use minimessage instead of the legacy codes, just set "use-minimessage: true" inside the config.yml. You can't use both minimessage and legacy codes "&" simultaneously.
+Item names (in the bomberman game for example) and sidebars currently don't support minimessage format on this plugin, so you must use the legacy codes.
+
+---
+
+### Schedule system ###
+ You can schedule the time the events are going to begin in the config.yml. The default config is:
+
+schedule:
+  - "event1,19:00"
+  - "event2,12:00"
+
+Replace "event1" or "event2" with the event name of the minigame, and the time with the corresponding time desired.
+
+You can toggle the schedule system using the command **/event schedule**

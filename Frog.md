@@ -1,0 +1,13 @@
+### Game overview ###
+A random block is going to be selected to become a snow block until every block turns into snow, them, a red wool block is going to appear somewhere, the first player to reach that red wool block is going to be the winner.
+
+The blocks that turn into snow will temporarily dissapear, and them the next time they will be back as a snow block. As the game advances, more and more blocks will turn into snow blocks, making the game more difficult, until there are no blocks left (all have turned into snow blocks). When that happens, the red wool block will appear on the place of some snow block.
+
+---
+### Game File Description ###
+- **Corner1**: fisrt corner location of the blocks 
+- **Corner2**: second corner location of the blocks
+- **time**: time for the blocks to temporarily dissapear after one block type turns into snow block.
+- **safe-interval**: time between the blocks appear and the next one turning into snow.
+- **warmup-time**: time for the snow blocks to dissapear after the game begins.
+- **red-wool-time**: time limit for the players to reach the red wool block when it appears.

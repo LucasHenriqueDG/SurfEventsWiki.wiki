@@ -11,6 +11,9 @@ The available perks are:
 - blindness: THe player will get blindness effect for 7 seconds.
 - landmine: The player will be able to place landimnes. The player will receive his landmine back when the last one he placed is activated. The landmines are cummulative, which means if the player finds another one, he will be able to place two landmines at the same time.
 
+In the following image, the "wall-block" is the oak log, and the barrier blocks are the iron blocks:
+![Bomberman arena](https://i.imgur.com/cgNogbE.png)
+
 ---
 ### Game File Description ###
 - **Corner1**: fisrt corner location of the arena

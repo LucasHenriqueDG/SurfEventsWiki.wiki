@@ -19,3 +19,6 @@ For the map to be saved, you must use the following command, **ONLY** after havi
 - **/frog (event-name) setuparena**
 
 That will save the blocks inside the regions between the two corners. The only type of block that can't be used is the snow block.
+
+A frog arena must look like something like this:
+![Frog arena](https://i.imgur.com/2LGgEjK.png)

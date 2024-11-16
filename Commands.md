@@ -1,0 +1,23 @@
+Here is a list of available command on the plugin, and their description:
+
+## Event Command ##
+
+### For Players ###
+- **/event**: Used by players to join an event.
+- **/event leave**: Used by players to leave the current event.
+
+### For Admins ###
+
+- **/event start (event-name)**: Used by admins to start a specific event.
+- **/event forcestart**: Force the current minigame to start (if the minimum players are waiting for the game).
+- **/event cancel**: Cancel the current event.
+- **/event reload**: Used by admins to reload the game files.
+- **/event create (event-type) (event-name)**: Create a new minigame file.
+- **/event list**: List all available minigame files loaded.
+- **/event schedule**: Toggles the schedule system on and off 
+
+## Specific commands for each minigame ##
+
+Some minigames require a special setup, to configurate their spawn locations, items, etc. These minigames are **fight, frog, horserace, quake, skywars, speedbuilders and topkiller**.
+
+To check their specific commands, look into their wiki section.

@@ -11,3 +11,11 @@ The blocks that turn into snow will temporarily dissapear, and them the next tim
 - **safe-interval**: time between the blocks appear and the next one turning into snow.
 - **warmup-time**: time for the snow blocks to dissapear after the game begins.
 - **red-wool-time**: time limit for the players to reach the red wool block when it appears.
+
+---
+
+### Saving the arena ###
+For the map to be saved, you must use the following command, **ONLY** after having set up the corner locations on the minigame file:
+- **/frog (event-name) setuparena**
+
+That will save the blocks inside the regions between the two corners. The only type of block that can't be used is the snow block.

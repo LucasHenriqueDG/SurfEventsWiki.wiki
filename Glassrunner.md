@@ -2,7 +2,7 @@
 The players must run to the other side of the glass field before the time limit. The game finish if there is only one player left at the end of the round, or if the game reaches level 20.
 
 Game arena example (you must ensure that the entrance is near the corner1)
-![game arena](blob:https://imgur.com/8f71d382-b65b-4c99-9c73-40a7969650da)
+![game arena](https://imgur.com/0WGFrIh)
 
 ---
 ### Game File Description ###

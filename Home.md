@@ -1,6 +1,6 @@
 Here you can learn how to setup your SurfEvents plugin.
 
-Make sure to follow the steps correctly, since some minigames have some special configuration required to be able to run.
+Make sure to follow the steps correctly, since **some minigames have some special configuration required** to be able to run.
 
 **Note**: If you are using SurfEvents Demo, you will be able to use only the following minigames:
 - Blockparty
@@ -9,3 +9,10 @@ Make sure to follow the steps correctly, since some minigames have some special 
 - Spleef
 - TopKiller
 
+## About the plugin ##
+
+SurfEvents is meant to be a fun addon for your survival server, it is not supposed to be plugin for a minigames only server (although you can use for it) since it only run one minigame per time.
+
+The minigames vary from more simple ones (like parkour and spleeg) to more complex (bomberman, speedbuilders). The main goal is not to have 15 highly complex minigames, but to add some fun minigames into your survival server.
+
+In future updates, new minigames can and probably are going be implemented, as well as new other features.

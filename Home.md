@@ -15,4 +15,4 @@ SurfEvents is meant to be a fun addon for your survival server, it is not suppos
 
 The minigames vary from more simple ones (like parkour and spleeg) to more complex (bomberman, speedbuilders). The main goal is not to have 15 highly complex minigames, but to add some fun minigames into your survival server.
 
-In future updates, new minigames can and probably are going be implemented, as well as new other features.
+In future updates, new minigames can and probably are going to be implemented, as well as new other features.

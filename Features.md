@@ -15,3 +15,13 @@ schedule:
 Replace "event1" or "event2" with the event name of the minigame, and the time with the corresponding time desired.
 
 You can toggle the schedule system using the command **/event schedule**
+
+### Rewards ###
+
+You can give players rewards at the end of each minigame.
+
+**Running commands:**
+- You can place commands to be run for each winner, use the **%player%** placeholder to replace the player name.
+
+** Economy **
+- You can give a economy prize directly using **Vault** and an economy plugin.

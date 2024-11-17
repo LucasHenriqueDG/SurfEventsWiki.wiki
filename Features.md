@@ -23,5 +23,5 @@ You can give players rewards at the end of each minigame.
 **Running commands:**
 - You can place commands to be run for each winner, use the **%player%** placeholder to replace the player name.
 
-** Economy **
+**Economy**
 - You can give a economy prize directly using **Vault** and an economy plugin.

@@ -19,7 +19,9 @@ The minigames vary from more simple ones (like parkour and spleeg) to more compl
 
 In future updates, new minigames can and probably are going to be implemented, as well as new other features.
 
-**THE PREMIUM VERSION IS NOT RELEASED YET**
+**The Premium version is currently available on:**
+
+- [Polymart](https://polymart.org/resource/surfevents.6860)
 
 ## Why a demo version ? ##
 

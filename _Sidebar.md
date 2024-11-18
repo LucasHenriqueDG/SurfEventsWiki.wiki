@@ -20,3 +20,4 @@ games
 * [spleef](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/spleef)
 * [spleeg](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/spleeg)
 * [topkiller](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/topkiller)
+* [sumo](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/sumo)

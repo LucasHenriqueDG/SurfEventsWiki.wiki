@@ -12,4 +12,4 @@ Two players will be sorted to battle against each other, trying to punch the ene
 ---
 ### Setting up the kit ###
 To setup the items that the players are going to receive during the battle (), you must take them within your inventory, and them use the command:
-- **/fight (event-name) setkit**
+- **/sumo (event-name) setkit**

@@ -21,6 +21,7 @@ In future updates, new minigames can and probably are going to be implemented, a
 
 **The Premium version is currently available on:**
 
+- [Spigot](https://www.spigotmc.org/resources/surfevents-add-minigames-into-your-survival-server.120881/)
 - [Polymart](https://polymart.org/resource/surfevents.6860)
 
 ## Why a demo version ? ##

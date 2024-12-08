@@ -12,3 +12,4 @@ The time for the players to try to find the sorted block will decrease as the ga
 - **time-limit**: minimum time for the game (the time decreases from starting-time to this gradually).
 - **use-schematics**: Use pre-made schematics instead of random patterns (worldedit required). If you set this option to true, make sure to use schematics that have the same size of the corner locations. Also, make sure that your schematics contains all the 16 wool colors.
 - **schematics**: If use-schematics is true, you should put all the schematic names that you want to use on this list 
+- **teleport-to-entrance**: Teleport or not the players to the entrance location (if false, you need to make sure the lobby location is within the game arena location)

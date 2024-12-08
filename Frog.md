@@ -11,6 +11,7 @@ The blocks that turn into snow will temporarily dissapear, and them the next tim
 - **safe-interval**: time between the blocks appear and the next one turning into snow.
 - **warmup-time**: time for the snow blocks to dissapear after the game begins.
 - **red-wool-time**: time limit for the players to reach the red wool block when it appears.
+- **teleport-to-entrance**: Teleport or not the players to the entrance location (if false, you need to make sure the lobby location is within the game arena location)
 
 ---
 

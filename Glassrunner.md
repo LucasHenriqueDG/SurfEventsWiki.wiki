@@ -12,3 +12,4 @@ Game arena example (you must ensure that the entrance is near the corner1)
 - **require-level-20**: If true, the game only ends if the player reaches level 20, not allowing a player to be the winner at level 10 or 11 for example (event if he is the only one left).
 - **wall-height**: The height of the wall that closes at the end of each round.
 - **level-time**: Time for the players to reach the other side.
+- **teleport-to-entrance**: Teleport or not the players to the entrance location (if false, you need to make sure the lobby location is within the game arena location)

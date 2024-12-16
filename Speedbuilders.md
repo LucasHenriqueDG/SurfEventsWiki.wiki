@@ -6,6 +6,7 @@ A random build wil be shown for all the players, after that, they will have to t
 - **setup-center**: this location is used to save new buildings, and also to display the correct build at the end of each round.
 - **time**: time for the players to build
 - **radius**: distance from the center location for the players to be able to build (on the x/z axis).
+- **duo-mode**: Should this event be duo mode? (In duo mode, players will have a duo player to share the same building spot, are they going to be helpful to each other?)
 
 ---
 

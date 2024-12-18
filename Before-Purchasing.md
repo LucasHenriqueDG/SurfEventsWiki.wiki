@@ -2,6 +2,7 @@
 
 Due to some limitations with PayPal in my region, I need to verify every payment that i receive, so when you buy the plugin, you will have to wait until I accept the payment. It should not take that much time, since I am going to be notified, however depending on your timezone, it can take some time.
 
+
 If you don't have a PayPal account, you can try purchasing the plugin on [Polymart](https://polymart.org/resource/surfevents.6860), using Stripe or a Patreon subscription method (Read the plugin description on Polymart)
 ---
 

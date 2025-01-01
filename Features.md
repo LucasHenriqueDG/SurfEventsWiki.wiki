@@ -9,10 +9,11 @@ Item names (in the bomberman game for example) and sidebars currently don't supp
  You can schedule the time the events are going to begin in the config.yml. The default config is:
 
 schedule:
-  - "event1,19:00"
-  - "event2,12:00"
+  - "event1,19:00,everyday"  #This event will run everyday, at 7pm
+  - "event2,13:00,sunday"    #This event will run only at sundays, at 1pm
+  - "event3,14:00"           #This event will run everyday, at 2pm
 
-Replace "event1" or "event2" with the event name of the minigame, and the time with the corresponding time desired.
+Replace "event1", "event2" and "event3" with the event name of the minigame, and the time with the corresponding time desired.
 
 You can toggle the schedule system using the command **/event schedule**
 

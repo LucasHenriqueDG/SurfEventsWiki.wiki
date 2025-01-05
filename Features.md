@@ -29,3 +29,10 @@ You can give players rewards at the end of each minigame.
 
 **Economy**
 - You can give a economy prize directly using **Vault** and an economy plugin.
+
+---
+
+## PlaceholderAPI support ##
+
+- %surfevents_current_game%: Displays the current game display name
+- %surfevents_players_playing%: Displays the current game total amount of players playing

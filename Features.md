@@ -17,6 +17,8 @@ Replace "event1", "event2" and "event3" with the event name of the minigame, and
 
 You can toggle the schedule system using the command **/event schedule**
 
+Player can see the schedule using **/events**
+
 ## Rewards ##
 
 You can give players rewards at the end of each minigame.

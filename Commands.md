@@ -5,7 +5,7 @@ Here is a list of available command on the plugin, and their description:
 ### For Players ###
 - **/event**: Used by players to join an event.
 - **/event leave**: Used by players to leave the current event.
-- ***/events**: Used to see the schedule for events
+- **/events**: Used to see the schedule for events
 
 ### For Admins ###
 

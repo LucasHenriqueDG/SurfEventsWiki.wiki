@@ -8,6 +8,7 @@
 games
 * [BlockParty](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/blockparty)
 * [Bomberman](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/bomberman)
+* [capture](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/capture)
 * [Fight](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/fight)
 * [frog](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/frog)
 * [glassrunner](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/glassrunner)

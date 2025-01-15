@@ -36,3 +36,16 @@ You can give players rewards at the end of each minigame.
 
 - %surfevents_current_game%: Displays the current game display name
 - %surfevents_players_playing%: Displays the current game total amount of players playing
+
+
+---
+
+## NoteBlockAPI support ##
+
+
+You can play custom nbs songs during your events, here's how you can enable that:
+
+- First, download and install in your server [NoteBlockAPI](https://www.spigotmc.org/resources/noteblockapi.19287/).
+- Restart your server, and then enable the "is-music-custom" option in your gamefile.
+- Now download some songs you would like to, paste them in the "music" directory, and in your gamefile, paste the full name of the file, containing the .nbs, for example: "music: mymusic1.nbs"
+- Now you have a custom song playing :)

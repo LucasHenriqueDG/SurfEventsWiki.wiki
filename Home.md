@@ -10,6 +10,7 @@ Make sure to follow the steps correctly, since **some minigames have some specia
 - Parkour
 - Spleef
 - TopKiller
+- Sumo
 
 ## About the plugin ##
 

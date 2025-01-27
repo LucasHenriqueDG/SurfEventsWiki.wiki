@@ -7,7 +7,7 @@ Here is a list of available command on the plugin, and their description:
 - **/event leave**: Used by players to leave the current event.
 - **/events**: Used to see the schedule for events
 
-### For Admins ### (Require permission surfevents.adm)
+### For Admins (Require permission surfevents.adm) ###
 
 - **/event start (event-name)**: Used by admins to start a specific event.
 - **/event forcestart**: Force the current minigame to start (if the minimum players are waiting for the game).

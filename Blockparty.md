@@ -4,12 +4,80 @@ In this game, a random wool block is going to appear on the players inventory, a
 The time for the players to try to find the sorted block will decrease as the game keeps running.
 
 ---
-### Game File Description ###
-- **Corner1**: fisrt corner location of the blocks (if schematics = false)
-- **Corner2**: second corner location of the blocks (if schematics = false)
-- **starting-time**: The starting time for the blocks to disappear after a random block be sorted.
-- **safe-interval**: time between the blocks being restored until the next block to be sorted.
-- **time-limit**: minimum time for the game (the time decreases from starting-time to this gradually).
-- **use-schematics**: Use pre-made schematics instead of random patterns (worldedit required). If you set this option to true, make sure to use schematics that have the same size of the corner locations. Also, make sure that your schematics contains all the 16 wool colors.
-- **schematics**: If use-schematics is true, you should put all the schematic names that you want to use on this list 
-- **teleport-to-entrance**: Teleport or not the players to the entrance location (if false, you need to make sure the lobby location is within the game arena location)
+# Event Configuration Guide
+
+This section provides an overview of the configurable settings for your event system, including locations, messages, prizes, commands, boss bar settings, boolean options, values, music, and other configurations.
+
+## Locations
+
+- **Lobby**: The location where players will be teleported when using `/event`.
+- **Entrance**: The location where players will be teleported when the event starts. This only applies if `teleport-to-entrance` is set to `true`.
+- **Spectators**: The location where eliminated players will be teleported. This only applies if `spectator-mode` is enabled.
+- **Corner 1**: The first corner location of the blocks. Stand above the corner to set up.
+- **Corner 2**: The second corner location of the blocks. Stand above the corner to set up.
+
+## Messages
+
+- **Display Name**: The name displayed in the `/events` viewer.
+- **Display Icon**: The icon displayed in the `/events` viewer.
+- **Display Description**: The description displayed in the `/events` viewer.
+- **Announce Message**: The message displayed to players when announcing the event.
+  - **Placeholders:** `%surfevents_current_game%`
+- **Join Message**: The message sent to players when they join the event.
+- **Starting Message**: The message sent to players when the event starts.
+- **Scoreboard Title**: The title of the sidebar scoreboard.
+
+## Prize
+
+- **Money Prize**: The amount of money winners will receive.
+
+## Commands
+
+- **Command Prizes**: Commands executed for all winners.
+  - **Placeholders:** `%player%`
+- **Command on Join**: Commands executed for every player that joins the event.
+  - **Placeholders:** `%player%`
+
+## BossBar Settings
+
+- **BossBar Message**: The waiting time BossBar message displayed.
+  - **Placeholders:** `%delay%`, `%remaining_players%`
+- **BossBar Starting Message**: The warmup time BossBar message displayed.
+  - **Placeholders:** `%delay%`
+- **BossBar Color**: The color of the BossBar.
+
+## Boolean Options
+
+- **Spectator Mode**: Allows eliminated players to spectate the event.
+- **Use Schematics**: Uses custom schematics instead of random patterns.
+  - If enabled, ensure that schematics are properly set up for the arena.
+- **Teleport to Entrance**: Teleports players to the entrance when the event begins.
+
+## Values
+
+- **Announcements**: The number of announcement messages displayed before starting the event.
+- **Announcement Time**: The time interval between each announcement message.
+- **Minimum Players**: The minimum number of players required to start the event.
+- **Skip to Starting With**: Skips to the warmup phase when this player count is reached.
+- **Starting Time Delay**: The duration of the warmup phase.
+- **Starting Time**: The duration before blocks disappear after players receive their color block.
+- **Safe Interval**: The time before blocks reappear after disappearing.
+- **Time Limit**: The minimum duration of the game.
+  - It is not recommended to set this below 0.5.
+
+## Music Settings
+
+- **Play Music**: Plays a custom song during the event.
+- **Music**: The song that will be played.
+  - If using a custom song, enter the filename from your music directory.
+- **Is Music Custom**: Specifies whether the song is a custom `.nbs` song.
+  - Requires NoteBlockAPI.
+
+## Other Settings
+
+- **Schematics**: If `use-schematics` is enabled, list the schematics to use.
+
+---
+
+This guide outlines all available configuration options to help you customize and manage your event system efficiently.
+

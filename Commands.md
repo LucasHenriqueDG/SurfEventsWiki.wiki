@@ -15,6 +15,7 @@ Here is a list of available command on the plugin, and their description:
 - **/event cancel**: Cancel the current event.
 - **/event reload**: Used by admins to reload the game files.
 - **/event create (event-type) (event-name)**: Create a new minigame file.
+- **/event edit (event-name)**: Opens the in-game editor for this game.
 
 - **/event schedule**: Toggles the schedule system on and off 
 

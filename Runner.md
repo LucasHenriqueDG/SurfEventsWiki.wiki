@@ -2,8 +2,66 @@
 Similar to a tnt run minigame, in this minigame the blocks the players step on are going to dissapear after a little while. The players remaining at the end is going to be the winner.
 
 ---
-### Game File Description ###
-- **height**: The height limit to eliminate the players
-- **break-all-blocks**: If true, all the blocks the player step on are going to be removed (i don't recomend it, but you can use it if you want)
-- **blocks**: If break-all-blocks is false, you can place here all the blocks that will be removed if the player steps on.  
-- **teleport-to-entrance**: Teleport or not the players to the entrance location (if false, you need to make sure the lobby location is within the game arena location)
+# Event Configuration Guide
+
+This guide provides an overview of the configurable settings for your event system, including locations, messages, prizes, commands, boss bar settings, boolean options, values, and other configurations.
+
+## Messages
+
+- **Display Name**: The name displayed in the `/events` viewer.
+- **Display Icon**: The icon displayed in the `/events` viewer.
+- **Display Description**: The description displayed in the `/events` viewer.
+- **Announce Message**: The message displayed to players when announcing the event.
+  - **Placeholders**: `%surfevents_current_game%`
+- **Scoreboard Title**: The title of the sidebar scoreboard.
+- **Join Message**: The message sent to players when they join the event.
+- **Starting Message**: The message sent to players when the event starts.
+- **Blocks**: The list of breakable blocks if `break-all-blocks` is false.
+
+## Boolean Options
+
+- **Spectator Mode**: Should players be able to spectate the event after being eliminated?
+- **Teleport to Entrance**: Should players be teleported to the entrance when the event begins?
+- **Break All Blocks**: Are all blocks breakable during the event?
+
+## Values
+
+- **Announcements**: The number of announcement messages displayed before starting the event.
+- **Announcement Time**: The time interval between each announcement message.
+- **Minimum Players**: The minimum number of players required to start the event.
+- **Skip to Starting With**: Skips to the warmup phase when this player count is reached.
+- **Starting Time Delay**: The duration of the warmup phase.
+- **Height**: The Y value threshold for eliminating players.
+
+## BossBar Settings
+
+- **BossBar Message**: The waiting time BossBar message displayed.
+  - **Placeholders**: `%delay%`, `%remaining_players%`
+- **BossBar Starting Message**: The warmup time BossBar message displayed.
+  - **Placeholders**: `%delay%`
+- **BossBar Color**: The color of the BossBar.
+
+## Locations
+
+- **Lobby**: The location where players will be teleported when using `/event`.
+- **Entrance**: The location where players will be teleported when the event starts. This only applies if `teleport-to-entrance` is set to `true`.
+- **Spectators**: The location where eliminated players will be teleported. This only applies if `spectator-mode` is enabled.
+
+## Prize
+
+- **Money Prize**: The amount of money the winners will receive.
+
+## Commands
+
+- **Command Prizes**: Commands executed for all winners.
+  - **Placeholders**: `%player%`
+- **Command on Join**: Commands executed for every player that joins the event.
+  - **Placeholders**: `%player%`
+
+## Music Settings
+
+- **Play Music**: Plays a custom song during the event.
+- **Music**: The song that will be played.
+  - If using a custom song, enter the filename from your music directory.
+- **Is Music Custom**: Specifies whether the song is a custom `.nbs` song.
+  - Requires NoteBlockAPI.

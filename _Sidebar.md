@@ -4,6 +4,7 @@
 * [Commands](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/commands)
 * [Creating a new Event](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/creating-a-new-event)
 * [Dependencies](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/dependencies)
+* [Placeholders](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/Placeholders)
 ---
 games
 * [BlockParty](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/blockparty)

@@ -79,5 +79,4 @@ This section provides an overview of the configurable settings for your event sy
 
 ---
 
-This guide outlines all available configuration options to help you customize and manage your event system efficiently.
 

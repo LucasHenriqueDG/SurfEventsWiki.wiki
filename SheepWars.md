@@ -79,8 +79,8 @@ This section provides an overview of the configurable settings for your event sy
 - **Is Music Custom**: Specifies whether the song is a custom `.nbs` song.
   - Requires NoteBlockAPI.
 
-## Kit 
-- ** You can add a special kit for the players to receive during the pvp.
+## Kit ##
+- You can add a special kit for the players to receive during the pvp.
 
 ---
 

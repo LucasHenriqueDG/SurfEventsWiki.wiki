@@ -19,6 +19,7 @@ games
 * [quake](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/quake)
 * [runner](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/runner)
 * [skywars](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/skywars)
+* [sheepwars](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/sheepwars)
 * [speedbuilders](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/speedbuilders)
 * [spleef](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/spleef)
 * [spleeg](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/spleeg)

@@ -19,6 +19,10 @@ This guide provides an overview of the configurable settings for your event syst
 - **Duo Damage Message**: The message displayed when a player tries to hit their ally.
 - **Not Enough Arenas Message**: The message displayed when there are not enough spawn locations for a player.
 - **Outside Arena Message**: The message displayed when a player tries to go outside the arena limits.
+- **player-death-message**: Message displayed when a player kills another one.
+  - **Placeholders**: %player%, %damager%
+- **player-death-message-nokill**: Message displayed when a player kills dies by unknown cause.
+  - **Placeholders**: %player%
 
 ## Boolean Options
 

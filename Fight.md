@@ -72,9 +72,6 @@ This section provides an overview of the configurable settings for your event sy
 - **Is Music Custom**: Specifies whether the song is a custom `.nbs` song.
   - Requires NoteBlockAPI.
 
+## Kit ##
+- You can add a special kit for the players to receive during the pvp.
 ---
-
----
-### Setting up the kit ###
-To setup the items that the players are going to receive during the pvp, you must take them within your inventory, and them use the command:
-- **/fight (event-name) setkit**

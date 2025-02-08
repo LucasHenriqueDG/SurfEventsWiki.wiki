@@ -27,4 +27,4 @@ games
 * [sumo](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/sumo)
 ---
 Developers Area
-* [API]((https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/api))
+* [API](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/api)

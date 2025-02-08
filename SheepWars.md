@@ -87,6 +87,6 @@ To setup the items that the players are going to receive during the pvp, you mus
 - **/sheepwars (event-name) setupkit**
 
 ---
-###Setting up the sheep spawn locations###
+### Setting up the sheep spawn locations ###
 To setup the locations where the sheep are going to spawn, you can use the command:
 - **/sheepwars (event-name) setuplocations**

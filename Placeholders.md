@@ -17,3 +17,11 @@
 
 
 %surfevents_next_time% - Returns the next event date time.
+
+%surfevents_current_game_info% - Return the "join-message" value of that game.
+
+%surfevents_minimum_players% - return the minimum amount to start the event.
+
+%surfevents_starting_amount% - Return the amount necessary to start the warmup phase.
+
+%surfevents_is_playing% - Returns if the player is in a event.

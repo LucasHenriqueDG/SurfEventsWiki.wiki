@@ -4,7 +4,7 @@ To begin creating your events, you first must create the minigame file.
 Everytime you want to create a new event, you must use the following command:
 
 **- /event create (event-type) (event-name)**
-- Replace **(event-type)** with one of the following values: blockparty, bomberman, capture, fight, frog, glassrunner, horserace, paintball, parkour, quake, runner, skywars, sheepwars, speedbuilders, spleef, spleeg, sumo, topkiller.
+- Replace **(event-type)** with one of the following values: blockparty, bomberman, capture, fight, frog, glassrunner, horserace, hotpotato, paintball, parkour, quake, runner, skywars, sheepwars, speedbuilders, spleef, spleeg, sumo, topkiller.
 - Replace **(event-name)** with any name you desire.
 
 Example of the usage of the command:

@@ -14,6 +14,7 @@ games
 * [frog](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/frog)
 * [glassrunner](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/glassrunner)
 * [horserace](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/horserace)
+* [hotpotato](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/hotpotato)
 * [paintball](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/paintball)
 * [parkour](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/parkour)
 * [quake](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/quake)

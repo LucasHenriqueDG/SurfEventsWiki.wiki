@@ -25,3 +25,7 @@
 %surfevents_starting_amount% - Return the amount necessary to start the warmup phase.
 
 %surfevents_is_playing% - Returns if the player is in a event.
+
+%surfevents_day_event_<index>% - Returns the indexed event name of the day (returns "---" if no event is found). Index starts with zero.
+ 
+%surfevents_day_event_time_<index>% - Returns the indexed event time of the day (returns "---" if no event is found). Index starts with zero.

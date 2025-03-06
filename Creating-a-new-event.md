@@ -22,10 +22,12 @@ You can also open the editor through the **/event list** gui by right-clicking t
 
 
 **Here is an example of the event list GUI**
+
 ![eventlist](https://i.imgur.com/SivlBte.png)
 
 
 **Example of an In-Game editor (for the skywars event in this case)**
+
 ![skyeditor](https://i.imgur.com/s6qQnIN.png)
 
 Every minigame have some default values, check them on this page. Also, some minigames will have specific values on its minigame file (check each minigame wiki page to know what is each value for).

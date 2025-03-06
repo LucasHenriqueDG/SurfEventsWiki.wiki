@@ -69,3 +69,10 @@ This guide provides an overview of the configurable settings for your event syst
 
 ---
 
+### Restoring the map ###
+After the event is finished, a task will remove all the blocks placed, and them restore the original blocks broken.
+
+For the restoration to occur, you must previously save the map. On the In-Game editor, click on the save game map icon:
+![icon](https://i.imgur.com/Pz2V5hp.png)
+
+Make sure to first have set up the corner1 and corner2 locations correctly, since the map will be restored based on these locations.

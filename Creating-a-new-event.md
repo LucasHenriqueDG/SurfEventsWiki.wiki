@@ -21,7 +21,7 @@ After that, a new .yml file will be created inside your **games folder**, in the
 You can also open the editor through the **/event list** gui by right-clicking the corresponding item to that event.
 
 
-**Here is an example of the event list GUI**
+**Here is an example of the event list GUI (use /event list to access it)**
 
 ![eventlist](https://i.imgur.com/SivlBte.png)
 

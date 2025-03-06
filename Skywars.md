@@ -95,9 +95,9 @@ You can separate the items in different ammounts, just like the image bellow:
 You can use the command **multiple times**, which means you are not limited to your inventory size to add the loot items. If you have added something you want to remove, you gonna need to delete the file and them create a new loot.
 
 ### Restoring the map ###
-After the event is finished, a task will remove all the blocks placed, and them restore the original blocks broken. This task doesn't deppend on worldedit, which means you don't need worldedit installed for the map to be restored, however this method has a limitation:
-- if you are not using worldedit to restore the map, you can't have liquids in the original map (that doesn't mean you cant place liquids during the event).
+After the event is finished, a task will remove all the blocks placed, and them restore the original blocks broken.
 
-If you have worldedit, You must use the following command to save the original map to a schematic file:
-- **/skywars (event-name) setupmap**
-You should use this command ONLY after configurating the entrance and radius values inside the minigame file, because the map is going to be save based on these values.
+For the restoration to occur, you must previously save the map. On the In-Game editor, click on the save game map icon:
+![icon](https://i.imgur.com/Pz2V5hp.png)
+
+Make sure to first have set up the corner1 and corner2 locations correctly, since the map will be restored based on these locations.

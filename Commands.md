@@ -16,7 +16,8 @@ Here is a list of available command on the plugin, and their description:
 - **/event reload**: Used by admins to reload the game files.
 - **/event create (event-type) (event-name)**: Create a new minigame file.
 - **/event edit (event-name)**: Opens the in-game editor for this game.
-
+- **/event forcejoin (player-name)**: Tries to force a player to join the current event.
+- **/event kick (player-name)**: Kick the player from the current event.
 - **/event schedule**: Toggles the schedule system on and off 
 
 ## Specific commands for each minigame ##

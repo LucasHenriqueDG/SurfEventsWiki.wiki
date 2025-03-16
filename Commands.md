@@ -10,7 +10,7 @@ Here is a list of available command on the plugin, and their description:
 ### For Admins (Require permission surfevents.adm) ###
 
 - **/event list**: Opens a GUI listing all available minigame files loaded. You can start events from that GUI or edit them.
-- **/event start (event-name)**: Used by admins to start a specific event.
+- **/event start (event-name)**: Used by admins to start a specific event. (you can let players use giving the "surfevents.start" permission)
 - **/event forcestart**: Force the current minigame to start (if the minimum players are waiting for the game).
 - **/event cancel**: Cancel the current event.
 - **/event reload**: Used by admins to reload the game files.

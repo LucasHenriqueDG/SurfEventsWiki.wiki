@@ -1,8 +1,16 @@
-%surfevents_wins% - Returns the player wins amount
+%surfevents_wins% - Returns the player wins amount.
 
+%surfevents_plays% - Returns the amount of games played by that player.
+
+%surfevents_wins_game_(game-name)% - Returns the player wins amount on that specific game.
+
+%surfevents_plays_game_(game-name)% - Returns the amount of games played by that player on that specific game.
+
+%surfevents_wins_type_(game-type)% - Returns the player wins amount on that specific game type.
+
+%surfevents_plays_type_(game-type)% - Returns the amount of games played by that player on that specific game type.
 
 %surfevents_current_game% - Returns the current game display-name
-
 
 %surfevents_players_playing% - Returns the current amount of players on the event
 

@@ -27,6 +27,10 @@
 
 **%surfevents_next_time%** - Returns the next event date time.
 
+**%surfevents_red_score%** - Returns the red team score for Paintball, Capture and Sheepwars.
+
+**%surfevents_blue_score%** - Returns the red team score for Paintball, Capture and Sheepwars.
+
 **%surfevents_current_game_info%** - Return the "join-message" value of that game.
 
 **%surfevents_minimum_players%** - return the minimum amount to start the event.

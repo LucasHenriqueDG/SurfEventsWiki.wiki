@@ -1,7 +1,7 @@
 ## Payment
 
 
-If you don't have a PayPal account, you can try purchasing the plugin on [Polymart](https://polymart.org/resource/surfevents.6860), using Stripe without having to wait for verification.
+If you don't have a PayPal account, you can try purchasing the plugin on [Polymart](https://polymart.org/resource/surfevents.6860), using Stripe.
 ---
 
 ## Version support

@@ -1,4 +1,3 @@
-`
 # Global Messages
 no-permission-message: "You don't have permission to do that."
 no-permission-message-join: "You don't have permission to join the event."
@@ -91,4 +90,3 @@ finishing-phase:
   global-commands-finishing-phase: []
   command-on-finishing-phase:
     - "msg %player% You are going to be teleported back soon."
-`

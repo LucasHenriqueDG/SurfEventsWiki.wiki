@@ -1,4 +1,5 @@
-`# Global Messages
+`
+# Global Messages
 no-permission-message: "You don't have permission to do that."
 no-permission-message-join: "You don't have permission to join the event."
 already-started-message: "This event has already started! Try joining earlier next time."
@@ -89,4 +90,5 @@ finishing-phase:
     - "world,10,100,10"
   global-commands-finishing-phase: []
   command-on-finishing-phase:
-    - "msg %player% You are going to be teleported back soon."`
+    - "msg %player% You are going to be teleported back soon."
+`

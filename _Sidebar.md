@@ -6,7 +6,7 @@
 * [Dependencies](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/dependencies)
 * [Placeholders](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/Placeholders)
 * [Permissions](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/permissions)
-* [Config.yml](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/Config Yml)
+* [Config.yml](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/Config_Yml)
 ---
 games
 * [BlockParty](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/blockparty)

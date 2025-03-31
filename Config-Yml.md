@@ -89,4 +89,4 @@ finishing-phase:
     - "world,10,100,10"
   global-commands-finishing-phase: []
   command-on-finishing-phase:
-    - "msg %player% You are going to be teleported back soon."```
+    - "msg %player% You are going to be teleported back soon."

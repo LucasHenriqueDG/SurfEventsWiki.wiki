@@ -90,3 +90,7 @@ finishing-phase:
   global-commands-finishing-phase: []
   command-on-finishing-phase:
     - "msg %player% You are going to be teleported back soon."
+
+log-system:
+  enabled: true
+  delete-after: 7

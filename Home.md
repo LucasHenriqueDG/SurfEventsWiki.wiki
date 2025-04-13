@@ -25,13 +25,16 @@ In future updates, new minigames can and probably are going to be implemented, a
 - [Spigot](https://www.spigotmc.org/resources/surfevents-add-minigames-into-your-survival-server.120881/)
 - [Polymart](https://polymart.org/resource/surfevents.6860)
 
-## Why a demo version ? ##
+## First Steps ##
 
-I started developing this plugin for personal use, but end up changing my mind and moving towards to make the plugin available for others. You might ask why i am making only a demo version available.
+To begin to configure the plugin, all you need to know is the following command:
 
-The reason is just one world, **TIME**.
+**/event menu**
 
-It takes too much time to develop more complex plugins, i am not saying that mine is the most complex plugin out there, but at least for me, it took a long time for develop it. Also, this is a way to motivate me to keep developing more minigames and plugins in general.
+Within this menu, you can get guided to every feature necessary for creating, editing and starting events.
+
+Some other features are only intractable through commands. To check it, access the commands wiki page [here](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/commands).
+
 
 ---
 

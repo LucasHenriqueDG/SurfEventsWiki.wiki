@@ -9,7 +9,6 @@ For a good minigame experience, some recommended values are:
 - 2 emerald spawn locations;
 - 4 diamond spawn locations;
 - 900 seconds of game time;
-- 
 
 The forge locations amount must be 4.
 

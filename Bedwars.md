@@ -5,9 +5,11 @@ You can check each value description through the In-Game editor.
 
 For the event to work, you must ensure that the forge locations, diamond spawn locations, emerald spawn locations and corner locations are all on the same world.
 
-The Recommended amount of ore locations are:
+For a good minigame experience, some recommended values are:
 - 2 emerald spawn locations;
 - 4 diamond spawn locations;
+- 900 seconds of game time;
+- 
 
 The forge locations amount must be 4.
 

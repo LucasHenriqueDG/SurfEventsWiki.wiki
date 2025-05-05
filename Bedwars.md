@@ -1,6 +1,8 @@
 ### Game overview ###
 A traditional Bedwars minigame. Here the objective is to destroy the bed of all the other teams, so them you can eliminate your opponents. You can collect ores to trade items and upgrades with the seller npc.
 
+You can check each value description through the In-Game editor.
+
 For the event to work, you must ensure that the forge locations, diamond spawn locations, emerald spawn locations and corner locations are all on the same world.
 
 The Recommended amount of ore locations are:

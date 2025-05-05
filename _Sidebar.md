@@ -9,6 +9,7 @@
 * [Config.yml](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/Config-Yml)
 ---
 games
+* [Bedwars](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/bedwars)
 * [BlockParty](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/blockparty)
 * [Bomberman](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/bomberman)
 * [capture](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/capture)

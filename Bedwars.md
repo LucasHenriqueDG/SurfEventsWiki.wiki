@@ -16,7 +16,7 @@ The forge locations amount must be 4.
 
 Default gamefile:
 
-´´´
+`
 enable-random: true
 display-name: "Bedwars"
 display-icon: "RED_BED"
@@ -171,3 +171,4 @@ respawn-delay: 5
 The plugin will detect automatically the nearest bed when it is broken for each team. You must ensure that you follow the correct order for the forge locations when you set up them (the correct order is described in the In-Game editor).
 
 If the game reaches its time limit, all the players are going to be teleported to the "deathmatch-spawn" location, and all the beds are going to be considered as broken.
+`

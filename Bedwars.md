@@ -16,7 +16,8 @@ The forge locations amount must be 4.
 
 Default gamefile:
 
-´´´enable-random: true
+´´´
+enable-random: true
 display-name: "Bedwars"
 display-icon: "RED_BED"
 display-description: "Destroy the bed of every team and then kill your enemies."

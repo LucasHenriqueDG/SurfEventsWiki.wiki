@@ -14,7 +14,7 @@ For a good minigame experience, some recommended values are:
 
 The forge locations amount must be 4.
 
-Default gamefile:
+**Default gamefile:**
 
 ```
 enable-random: true

@@ -5,78 +5,97 @@ Game arena example (you must ensure that the entrance is near the corner1)
 ![game arena](https://i.imgur.com/0WGFrIh.png)
 
 ---
-# Event Configuration Guide
 
-This section provides an overview of the configurable settings for your event system, including locations, messages, prizes, commands, boss bar settings, boolean options, values, music, and other configurations.
+**Default gamefile:**
+```
+enable-random: true
+event-type: "glassrunner"
+display-name: "GlassRunner"
+display-icon: "glass"
+display-description: "Run from one side to another without\n
+falling in the holes."
 
-## Locations
+spectator-mode: true
+announcements: 8
+announcement-time: 30
+minimum-players: 2
+skip-to-starting-with: 6
+starting-time-delay: 10
+spectators-maximum-distance: 100
 
-- **Lobby**: The location where players will be teleported when using `/event`.
-- **Entrance**: The location where players will be teleported when the event starts. This only applies if `teleport-to-entrance` is set to `true`.
-- **Spectators**: The location where eliminated players will be teleported. This only applies if `spectator-mode` is enabled.
-- **Corner 1**: First corner location of the blocks. Stand above the corner to set up.
-- **Corner 2**: Second corner location of the blocks. Stand above the corner to set up.
+bossbar-message: "%delay% to start the game or %remaining_players% player(s)."
+bossbar-starting-message: "Game will start in %delay% seconds."
+bossbar-color: "BLUE"
+warmup-scoreboard:
+  - "Run from one side to another"
+  - "without falling in the holes."
+lobby:
+  world: "world"
+  x: 0
+  y: 100
+  z: 0
+  yaw: 90
+  pitch: 0
 
-## Messages
+entrance:
+  world: "world"
+  x: 0
+  y: 100
+  z: 0
+  yaw: 90
+  pitch: 0
 
-- **Display Name**: The name displayed in the `/events` viewer.
-- **Display Icon**: The icon displayed in the `/events` viewer.
-- **Display Description**: The description displayed in the `/events` viewer.
-- **Scoreboard Title**: The title of the sidebar scoreboard.
-- **Join Message**: The message sent to players when they join the event.
-- **Starting Message**: The message sent to players when the event starts.
-- **Announce Message**: The message displayed to players when announcing the event.
-  - **Placeholders:** `%surfevents_current_game%`
-- **Level Message**: Displayed when a new level begins.
-- **Interval Message**: Displayed when a level ends.
-- **Action Bar**: Action bar timer message.
-  - **Placeholders:** `%time%`
+spectators:
+  world: "world"
+  x: 0
+  y: 100
+  z: 0
+  yaw: 90
+  pitch: 0
 
-## Boolean Options
+announce-message:
+  - "&d[Event] %surfevents_current_game% is going to start soon."
+  - "&d[Event] To join, use /event."
+  - "&d[Event] Reward: 5000 coins."
+  - "&d[Event] This event has PvP &4OFF&d."
 
-- **Spectator Mode**: Allows eliminated players to spectate the event.
-- **Require Level 20**: Players must reach level 20 to win.
-  - If false, the game can end before that.
-- **Teleport to Entrance**: Teleports players to the entrance when the event begins.
+money-prize: 100.0
+command-prizes:
+  - say %player% won the event!
+command-on-join:
+  - msg %player% You have joined the event, good luck!
+command-on-leave:
+  -
+global-commands-on-announce:
+  -
+global-commands-on-start:
+  -
+global-commands-on-finish:
+  -
+scoreboard-tittle: "&b[Glass Runner]"
+                     
+corner1:
+  world: "world"
+  x: 0
+  y: 100
+  z: 0
+corner2:
+  world: "world"
+  x: 40
+  y: 100
+  z: 20
 
-## Values
 
-- **Announcements**: The number of announcement messages displayed before starting the event.
-- **Announcement Time**: The time interval between each announcement message.
-- **Minimum Players**: The minimum number of players required to start the event.
-- **Skip to Starting With**: Skips to the warmup phase when this player count is reached.
-- **Starting Time Delay**: The duration of the warmup phase.
-- **Difficulty**: The percentage of blocks that turn into air each round.
-  - The recommended value is the default.
-- **Wall Height**: The height of the walls.
-- **Level Time**: The time players have to cross the glass field.
+join-message: "[Glass Runner] Run to the other side avoiding falling into the void. Be the last one or reach level 20 to win."
+level-message: "&d[Glass Runner] Level %level%."
+interval-message: "&d[Glass Runner] Starting next level in 5 seconds..."
+action-bar: "&aRemaining time: %time% seconds."
 
-## BossBar Settings
-
-- **BossBar Message**: The waiting time BossBar message displayed.
-  - **Placeholders:** `%delay%`, `%remaining_players%`
-- **BossBar Starting Message**: The warmup time BossBar message displayed.
-  - **Placeholders:** `%delay%`
-- **BossBar Color**: The color of the BossBar.
-
-## Prize
-
-- **Money Prize**: The amount of money winners will receive.
-
-## Commands
-
-- **Command Prizes**: Commands executed for all winners.
-  - **Placeholders:** `%player%`
-- **Command on Join**: Commands executed for every player that joins the event.
-  - **Placeholders:** `%player%`
-
-## Music Settings
-
-- **Play Music**: Plays a custom song during the event.
-- **Music**: The song that will be played.
-  - If using a custom song, enter the filename from your music directory.
-- **Is Music Custom**: Specifies whether the song is a custom `.nbs` song.
-  - Requires NoteBlockAPI.
-
----
-
+teleport-to-entrance: true
+difficulty: 13.5
+require-level-20: false
+wall-height: 3
+level-time: 16
+play-music: false
+music: "music_disc.wait"
+is-music-custom: false

@@ -6,63 +6,93 @@ Example of sign:
 ![sign example](https://i.imgur.com/2HGYWqV.png)
 
 ---
-# Event Configuration Guide
 
-This section provides an overview of the configurable settings for your event system, including locations, messages, prizes, commands, boss bar settings, boolean options, values, music, and other configurations.
+You can place more than one sign, since the plugin will check for the sign text.
 
-## Messages
+**Default gamefile:**
 
-- **Display Name**: The name displayed in the `/events` viewer.
-- **Display Icon**: The icon displayed in the `/events` viewer.
-- **Display Description**: The description displayed in the `/events` viewer.
-- **Scoreboard Title**: The title of the sidebar scoreboard.
-- **Join Message**: The message sent to players when they join the event.
-- **Starting Message**: The message sent to players when the event starts.
-- **Sign Lines**: The lines of the clicking sign required to finish the parkour.
+```
+enable-random: true
+event-type: "parkour"
+display-name: "Parkour"
+display-icon: "leather_boots"
+display-description: "Be the first one to reach the sign\n
+and complete the parkour."
 
-## Boolean Options
+spectator-mode: true
+announcements: 8
+announcement-time: 30
+minimum-players: 2
+skip-to-starting-with: 6
+starting-time-delay: 10
+spectators-maximum-distance: 100
 
-- **Spectator Mode**: Allows players to spectate the event after being eliminated.
-- **Eliminate Water**: Determines if players should be eliminated when they touch water.
+bossbar-message: "%delay% to start the game or %remaining_players% player(s)."
+bossbar-starting-message: "Game will start in %delay% seconds."
+bossbar-color: "BLUE"
+bossbar-ingame-message: "%delay% to finish the game."
+warmup-scoreboard:
+  - "Be the first one to"
+  - "reach the sign and"
+  - "complete the parkour."
+lobby:
+  world: "world"
+  x: 0
+  y: 100
+  z: 0
+  yaw: 90
+  pitch: 0
 
-## Values
+entrance:
+  world: "world"
+  x: 0
+  y: 100
+  z: 0
+  yaw: 90
+  pitch: 0
 
-- **Announcements**: The number of announcement messages displayed before starting the event.
-- **Announcement Time**: The time interval between each announcement message.
-- **Minimum Players**: The minimum number of players required to start the event.
-- **Skip to Starting With**: Skips to the warmup phase when this player count is reached.
-- **Starting Time Delay**: The duration of the warmup phase.
-- **Time Limit**: The time limit to finish the parkour.
+spectators:
+  world: "world"
+  x: 0
+  y: 100
+  z: 0
+  yaw: 90
+  pitch: 0
 
-## BossBar Settings
+announce-message:
+  - "&d[Event] %surfevents_current_game% is going to start soon."
+  - "&d[Event] To join, use /event."
+  - "&d[Event] Reward: 5000 coins."
+  - "&d[Event] This event has PvP &4OFF&d."
 
-- **BossBar Message**: The waiting time BossBar message displayed.
-  - **Placeholders**: `%delay%`, `%remaining_players%`
-- **BossBar Starting Message**: The warmup time BossBar message displayed.
-  - **Placeholders**: `%delay%`
-- **BossBar Color**: The color of the BossBar.
+money-prize: 100.0
+command-prizes:
+  - say %player% won the event!
+command-on-join:
+  - msg %player% You have joined the event, good luck!
+command-on-leave:
+  -
+global-commands-on-announce:
+  -
+global-commands-on-start:
+  -
+global-commands-on-finish:
+  -
+scoreboard-tittle: "&b[Parkour]"
+                     
+join-message: "[Parkour] Be the first to reach the sign to win this race."
+starting-message: "§d[Parkour] RUN!"
 
-## Locations
+sign-lines:
+  - "[PARKOUR]"
+  - "Click here"
+  - "to finish"
+  - "the event."
 
-- **Lobby**: The location where players will be teleported when using `/event`.
-- **Entrance**: The location where players will be teleported when the event starts. This only applies if `teleport-to-entrance` is set to `true`.
-- **Spectators**: The location where eliminated players will be teleported. This only applies if `spectator-mode` is enabled.
-
-## Prize
-
-- **Money Prize**: The amount of money the winners will receive.
-
-## Commands
-
-- **Command Prizes**: Commands executed for all winners.
-  - **Placeholders**: `%player%`
-- **Command on Join**: Commands executed for every player that joins the event.
-  - **Placeholders**: `%player%`
-
-## Music Settings
-
-- **Play Music**: Plays a custom song during the event.
-- **Music**: The song that will be played.
-  - If using a custom song, enter the filename from your music directory.
-- **Is Music Custom**: Specifies whether the song is a custom `.nbs` song.
-  - Requires NoteBlockAPI.
+eliminate-water: false
+restart-instead-of-eliminate: false
+height: 0
+time-limit: 300
+play-music: false
+music: "music_disc.blocks"
+is-music-custom: false

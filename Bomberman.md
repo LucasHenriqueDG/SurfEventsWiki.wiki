@@ -15,87 +15,113 @@ In the following image, the "wall-block" is the oak log, and the barrier blocks 
 ![Bomberman arena](https://i.imgur.com/cgNogbE.png)
 
 ---
-# Event Configuration Guide
 
-This section provides an overview of the configurable settings for your event system, including locations, messages, prizes, commands, boss bar settings, boolean options, values, music, and other configurations.
+Make sure to setup correctly the corner locations.
 
-## Locations
+**Default gamefile:**
 
-- **Lobby**: The location where players will be teleported when using `/event`.
-- **Entrance**: The location where players will be teleported when the event starts. This only applies if `teleport-to-entrance` is set to `true`.
-- **Spectators**: The location where eliminated players will be teleported. This only applies if `spectator-mode` is enabled.
-- **Corner 1**: The first corner location of the blocks. Stand above the corner to set up.
-- **Corner 2**: The second corner location of the blocks. Stand above the corner to set up.
+```
+enable-random: true
+event-type: "bomberman"
+display-name: "Bomberman"
+display-icon: "tnt"
+display-description: "Use your bombs to eliminate other players\n
+and find perks to get stronger."
 
-## Messages
+spectator-mode: true
+announcements: 8
+announcement-time: 30
+minimum-players: 2
+skip-to-starting-with: 6
+starting-time-delay: 10
+spectators-maximum-distance: 100
 
-- **Display Name**: The name displayed in the `/events` viewer.
-- **Display Icon**: The icon displayed in the `/events` viewer.
-- **Display Description**: The description displayed in the `/events` viewer.
-- **Scoreboard Title**: The title of the sidebar scoreboard.
-- **Join Message**: The message sent to players when they join the event.
-- **Starting Message**: The message sent to players when the event starts.
-- **Announce Message**: The message displayed to players when announcing the event.
-  - **Placeholders:** `%surfevents_current_game%`
-- **Extra Bomb Message**: Displayed when a player receives an extra bomb.
-- **Extra Landmine Message**: Displayed when a player receives an extra landmine.
-- **Extra Power Message**: Displayed when a player receives a power perk.
-- **Shovel Message**: Displayed when a player receives a moving bomb perk.
-- **Boots Message**: Displayed when a player receives a kicking bomb perk.
-- **Extra Life Message**: Displayed when a player receives an extra life.
-- **Speed Message**: Displayed when a player receives a speed perk.
-- **Blind Message**: Displayed when a player gets a blindness item.
-- **Life Lost Message**: Displayed when a player loses one of their lives.
-- **Shovel Name**: The name of the shovel item.
-- **Boots Name**: The name of the boots item.
-- **Landmine Name**: The name of the landmine item.
-- **Bomb Name**: The name of the bomb item.
-- **Block**: The type of block that will be destroyable.
-- **Barrier Block**: The block used inside the arena that will not be destroyable.
-- **Wall Block**: The block that will surround the arena.
+bossbar-ingame-message: "%delay% to finish the game."
+bossbar-message: "%delay% to start the game or %remaining_players% player(s)."
+bossbar-starting-message: "Game will start in %delay% seconds."
+bossbar-color: "BLUE"
+warmup-scoreboard:
+  - "Use your bombs to eliminate "
+  - "other players"
+  - "and find perks to get"
+  - "stronger."
+lobby:
+  world: "world"
+  x: 0
+  y: 100
+  z: 0
+  yaw: 90
+  pitch: 0
 
-## Boolean Options
+spectators:
+  world: "world"
+  x: 0
+  y: 100
+  z: 0
+  yaw: 90
+  pitch: 0
 
-- **Spectator Mode**: Allows eliminated players to spectate the event.
+announce-message:
+  - "&d[Event] %surfevents_current_game% is going to start soon."
+  - "&d[Event] To join, use /event."
+  - "&d[Event] Reward: 5000 coins."
+  - "&d[Event] This event has PvP &4OFF&d."
 
-## Values
-
-- **Announcements**: The number of announcement messages displayed before starting the event.
-- **Announcement Time**: The time interval between each announcement message.
-- **Minimum Players**: The minimum number of players required to start the event.
-- **Skip to Starting With**: Skips to the warmup phase when this player count is reached.
-- **Starting Time Delay**: The duration of the warmup phase.
-- **Blocks Percentage**: The percentage of blocks that will fill the arena when the game begins.
-- **Bomb Time**: The time before bombs explode.
-
-## BossBar Settings
-
-- **BossBar Message**: The waiting time BossBar message displayed.
-  - **Placeholders:** `%delay%`, `%remaining_players%`
-- **BossBar Starting Message**: The warmup time BossBar message displayed.
-  - **Placeholders:** `%delay%`
-- **BossBar Color**: The color of the BossBar.
-
-## Prize
-
-- **Money Prize**: The amount of money winners will receive.
-
-## Commands
-
-- **Command Prizes**: Commands executed for all winners.
-  - **Placeholders:** `%player%`
-- **Command on Join**: Commands executed for every player that joins the event.
-  - **Placeholders:** `%player%`
-
-## Music Settings
-
-- **Play Music**: Plays a custom song during the event.
-- **Music**: The song that will be played.
-  - If using a custom song, enter the filename from your music directory.
-- **Is Music Custom**: Specifies whether the song is a custom `.nbs` song.
-  - Requires NoteBlockAPI.
-
----
+money-prize: 100.0
+command-prizes:
+  - say %player% won the event!
+command-on-join:
+  - msg %player% You have joined the event, good luck!
+command-on-leave:
+  -
+global-commands-on-announce:
+  -
+global-commands-on-start:
+  -
+global-commands-on-finish:
+  -
+scoreboard-tittle: "&b[Bomberman]"
 
 
+corner1:
+  world: "world"
+  x: 0
+  y: 100
+  z: 0
+
+corner2:
+  world: "world"
+  x: 20
+  y: 100
+  z: 20
+
+join-message: "[Bomberman] Place bombs to destroy blocks and eliminate other players. Do not bomb yourself!"
+starting-message: "[Bomberman] Bomb it!"
+extra-bomb-message: "[Bomberman] You got an extra bomb"
+extra-landmine-message: "[Bomberman] You have found a landmine. If you find more you can place extra landmines."
+extra-power-message: "[Bomberman] Now your bombs and mines are more powerful."
+shovel-message: "[Bomberman] Now you can move bombs through blocks."
+boots-message: "[Bomberman] Now you can kick bombs until they hit a block."
+extra-life-message: "[Bomberman] You have found an extra life. If you lose one life, you gonna be invincible for 5 seconds."
+speed-message: "[Bomberman] Gotta go fast."
+blind-message: "[Bomberman] Someone have turned the lights off."
+life-lost-message: "[Bomberman] You have lost one of your extra lives. You are invincible for 5 seconds..."
+
+shovel-name: "&b&lMove Bombs"
+boots-name: "&a&lKick Bomb"
+landmine-name: "&9&lPlace Landmine"
+bomb-name: "&4&lBomb"
+
+title-message: "Starting in"
+starting-delay: 5
+blocks-percentage: 40
+block: "cobblestone"
+barrier-block: "iron_block"
+bomb-time: 2.5
+wall-block: "oak_log"
+play-music: false
+music: "music_disc.blocks"
+is-music-custom: false
+use-countdown: true
+time: 300
 

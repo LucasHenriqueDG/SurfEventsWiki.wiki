@@ -14,7 +14,7 @@ The player will mount you when you are capturing them:
 
 Make sure to setup the entrance locations above a red wool and a blue wool for each team, since those are going to be used to check if the player is in prison.
 
-Default gamefile:
+**Default gamefile:**
 
 ```
 enable-random: true

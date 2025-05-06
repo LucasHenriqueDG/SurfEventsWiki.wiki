@@ -16,7 +16,7 @@ The forge locations amount must be 4.
 
 Default gamefile:
 
-`
+``
 enable-random: true
 display-name: "Bedwars"
 display-icon: "RED_BED"

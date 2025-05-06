@@ -3,7 +3,13 @@ Players can break blocks using their hands, or, if enabled, by shooting arrows. 
 
 ---
 
-Default gamefile:
+
+For the restoration to occur, you must previously save the map. On the In-Game editor, click on the save game map icon:
+![icon](https://i.imgur.com/Pz2V5hp.png)
+
+Make sure to first have set up the corner1 and corner2 locations correctly, since the map will be restored based on these locations.
+
+**Default gamefile:**
 
 ```
 enable-random: true
@@ -99,7 +105,3 @@ music: "music_disc.cat"
 is-music-custom: false
 use-countdown: true
 
-For the restoration to occur, you must previously save the map. On the In-Game editor, click on the save game map icon:
-![icon](https://i.imgur.com/Pz2V5hp.png)
-
-Make sure to first have set up the corner1 and corner2 locations correctly, since the map will be restored based on these locations.

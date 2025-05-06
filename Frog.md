@@ -10,6 +10,7 @@ A frog arena must look like something like this:
 
 ---
 
+Make sure to setup correctly the corner locations before saving the map.
 
 
 **Default gamefile:**

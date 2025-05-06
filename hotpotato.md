@@ -4,74 +4,87 @@ In this game, a random player will be selected to hold an potato, they must pass
 The last player remaining will be the winner.
 
 ---
-# Event Configuration Guide
 
-This section provides an overview of the configurable settings for your event system, including locations, messages, prizes, commands, boss bar settings, boolean options, values, music, and other configurations.
+**Default gamefile:**
 
-## Locations
+```
+enable-random: true
+display-name: "Hot Potato"
+display-icon: "POTATO"
+display-description: "Avoid holding the potato when the time hits zero."
+spectator-mode: true
+announcements: 8
+announcement-time: 30
+minimum-players: 2
+skip-to-starting-with: 6
+starting-time-delay: 10
+spectators-maximum-distance: 100
 
-- **Lobby**: The location where players will be teleported when using `/event`.
-- **Entrance**: The location where players will be teleported when the event starts. This only applies if `teleport-to-entrance` is set to `true`.
-- **Spectators**: The location where eliminated players will be teleported. This only applies if `spectator-mode` is enabled.
+bossbar-message: "%delay% to start the game or %remaining_players% player(s)."
+bossbar-starting-message: "Game will start in %delay% seconds."
+bossbar-color: "BLUE"
+bossbar-ingame-message: "%delay% to explode the potato."
+current-holder-message: "&a %player% is holding the potato"
+holding-message: "&c&lYou are holding the potato"
+starting-message: "Avoid the potato!"
 
-## Messages
+warmup-scoreboard:
+  - "Avoid holding the potato"
+  - "when the time hits zero."
+lobby:
+  world: "world"
+  x: 0.0
+  y: 100.0
+  z: 10.0
+  yaw: 90
+  pitch: 0
 
-- **Display Name**: The name displayed in the `/events` viewer.
-- **Display Icon**: The icon displayed in the `/events` viewer.
-- **Display Description**: The description displayed in the `/events` viewer.
-- **Announce Message**: The message displayed to players when announcing the event.
-  - **Placeholders:** `%surfevents_current_game%`
-- **Join Message**: The message sent to players when they join the event.
-- **Starting Message**: The message sent to players when the event starts.
-- **Scoreboard Title**: The title of the sidebar scoreboard.
-- **current-holder-message**: Actionbar message displayed showing the current holder.
-  - **Placeholders:** %player%
-- **holding-message**: Actionbar message displayed to the current holder.
+entrance:
+  world: "world"
+  x: 0
+  y: 100
+  z: 0
+  yaw: 90
+  pitch: 0
 
+spectators:
+  world: "world"
+  x: 0
+  y: 100
+  z: 0
+  yaw: 90
+  pitch: 0
 
-## Prize
+announce-message:
+  - "&d[Event] %surfevents_current_game% is going to start soon."
+  - "&d[Event] To join, use /event."
+  - "&d[Event] Reward: 5000 coins."
+  - "&d[Event] This event has PvP &4OFF&d."
 
-- **Money Prize**: The amount of money winners will receive.
+money-prize: 100.0
+command-prizes:
+  - say %player% won the event!
+command-on-join:
+  - msg %player% You have joined the event, good luck!
+command-on-leave:
+  -
+global-commands-on-announce:
+  -
+global-commands-on-start:
+  -
+global-commands-on-finish:
+  -
+scoreboard-tittle: "&b[HotPotato]"
 
-## Commands
+event-type: "hotpotato"
+join-message: "[HotPotato] Avoid holding the potato when the time hits zero.."
 
-- **Command Prizes**: Commands executed for all winners.
-  - **Placeholders:** `%player%`
-- **Command on Join**: Commands executed for every player that joins the event.
-  - **Placeholders:** `%player%`
+teleport-to-entrance: true
+explosion-delay: 20
+title-message: "Starting in"
+starting-delay: 5
 
-## BossBar Settings
-
-- **BossBar Message**: The waiting time BossBar message displayed.
-  - **Placeholders:** `%delay%`, `%remaining_players%`
-- **BossBar Starting Message**: The warmup time BossBar message displayed.
-  - **Placeholders:** `%delay%`
-- **BossBar Color**: The color of the BossBar.
-
-## Boolean Options
-
-- **Spectator Mode**: Allows eliminated players to spectate the event.
-- **Use Schematics**: Uses custom schematics instead of random patterns.
-  - If enabled, ensure that schematics are properly set up for the arena.
-- **Teleport to Entrance**: Teleports players to the entrance when the event begins.
-
-## Values
-
-- **Announcements**: The number of announcement messages displayed before starting the event.
-- **Announcement Time**: The time interval between each announcement message.
-- **Minimum Players**: The minimum number of players required to start the event.
-- **Skip to Starting With**: Skips to the warmup phase when this player count is reached.
-- **Starting Time Delay**: The duration of the warmup phase.
-- **Explosion Delay**: Time for the bomb to explode.
-
-## Music Settings
-
-- **Play Music**: Plays a custom song during the event.
-- **Music**: The song that will be played.
-  - If using a custom song, enter the filename from your music directory.
-- **Is Music Custom**: Specifies whether the song is a custom `.nbs` song.
-  - Requires NoteBlockAPI.
-
----
-
-
+music: "music_disc.blocks"
+play-music: false
+is-music-custom: false
+use-countdown: true

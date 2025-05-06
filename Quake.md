@@ -4,81 +4,93 @@ Based on the quake game, in this minigame the players will use their weapon to s
 The player with the most points at the end of the time is going to be the winner.
 
 ---
-# Event Configuration Guide
 
-This section provides an overview of the configurable settings for your event system, including locations, messages, prizes, commands, boss bar settings, boolean options, values, music, and other configurations.
+The amount of maximum players allowed is determined by the amount of spawn locations.
 
-## Messages
+**Default gamefile:**
 
-- **Display Name**: The name displayed in the `/events` viewer.
-- **Display Icon**: The icon displayed in the `/events` viewer.
-- **Display Description**: The description displayed in the `/events` viewer.
-- **Announce Message**: The message displayed to players when announcing the event.
-  - **Placeholders**: `%surfevents_current_game%`
-- **Scoreboard Title**: The title of the sidebar scoreboard.
-- **Join Message**: The message sent to players when they join the event.
-- **Starting Message**: The message sent to players when the event starts.
-- **Kill Message**: The message displayed when you shoot a player.
-  - **Placeholders**: `%killer%`, `%killed%`
-- **Weapon Item**: The item used as your weapon.
+```
+enable-random: true
+event-type: "quake"
+display-name: "Quake"
+display-icon: "stone_hoe"
+display-description: "Use your gun to shoot in your enemies\n
+and also to dash forward. The player with the highest score\n
+by the end of the time will be the winner."
+tie-break-message: "Next to score will be the winner"
 
-## Boolean Options
+spectator-mode: true
+announcements: 8
+announcement-time: 30
+minimum-players: 2
+skip-to-starting-with: 6
+starting-time-delay: 10
+spectators-maximum-distance: 100
 
-- **Spectator Mode**: Allows players to spectate the event after being eliminated.
+bossbar-message: "%delay% to start the game or %remaining_players% player(s)."
+bossbar-starting-message: "Game will start in %delay% seconds."
+bossbar-ingame-message: "%delay% to finish the game."
+bossbar-color: "BLUE"
 
-## Values
+warmup-scoreboard:
+  - "Use your gun to shoot at"
+  - "your enemies and also to"
+  - "dash forward. The player with"
+  - "the highest score by the end"
+  - "of the time will be the winner."
+lobby:
+  world: "world"
+  x: 0
+  y: 100
+  z: 0
+  yaw: 90
+  pitch: 0
 
-- **Announcements**: The number of announcement messages displayed before starting the event.
-- **Announcement Time**: The time interval between each announcement message.
-- **Minimum Players**: The minimum number of players required to start the event.
-- **Skip to Starting With**: Skips to the warmup phase when this player count is reached.
-- **Starting Time Delay**: The duration of the warmup phase.
-- **Shoot Max Distance**: The maximum distance your shoot will have an effect.
-  - **Note**: Do not set a very high number.
-- **Jump Delay**: The delay to dash again.
-- **Shoot Delay**: The delay to shoot again.
-- **Jump Intensity**: The dash velocity.
-- **Time**: The game playtime.
+spectators:
+  world: "world"
+  x: 0
+  y: 100
+  z: 0
+  yaw: 90
+  pitch: 0
 
-## BossBar Settings
+announce-message:
+  - "&d[Event] %surfevents_current_game% is going to start soon."
+  - "&d[Event] To join, use /event."
+  - "&d[Event] Reward: 5000 coins."
+  - "&d[Event] This event has PvP &4OFF&d."
 
-- **BossBar Message**: The waiting time BossBar message displayed.
-  - **Placeholders**: `%delay%`, `%remaining_players%`
-- **BossBar Starting Message**: The warmup time BossBar message displayed.
-  - **Placeholders**: `%delay%`
-- **BossBar Color**: The color of the BossBar.
+money-prize: 100.0
+command-prizes:
+  - say %player% won the event!
+command-on-join:
+  - msg %player% You have joined the event, good luck!
+command-on-leave:
+  -
+global-commands-on-announce:
+  -
+global-commands-on-start:
+  -
+global-commands-on-finish:
+  -
+scoreboard-tittle: "&b[Quake]"
+                     
 
-## Locations
+join-message: "[Quake] Use your gun to shoot at the other players. Use the right button of the mouse to dash forward."
+starting-message: "&d[Quake] Shoot out!"
+kill-message: "&a%killer% &f-> &c%killed%"
+last-kill-message: "[Quake] &c&lThe next shooter to score a point is going to be the winner!"
 
-- **Lobby**: The location where players will be teleported when using `/event`.
-- **Entrance**: The location where players will be teleported when the event starts. This only applies if `teleport-to-entrance` is set to `true`.
-- **Spectators**: The location where eliminated players will be teleported. This only applies if `spectator-mode` is enabled.
+shoot-max-distance: 45
+weapon-item: "stone_hoe"
+model-data: 0
 
-## Prize
+jump-delay: 3.0
+shoot-delay: 1.5
+jump-intensity: 1.5
 
-- **Money Prize**: The amount of money the winners will receive.
-
-## Commands
-
-- **Command Prizes**: Commands executed for all winners.
-  - **Placeholders**: `%player%`
-- **Command on Join**: Commands executed for every player that joins the event.
-  - **Placeholders**: `%player%`
-
-## Music Settings
-
-- **Play Music**: Plays a custom song during the event.
-- **Music**: The song that will be played.
-  - If using a custom song, enter the filename from your music directory.
-- **Is Music Custom**: Specifies whether the song is a custom `.nbs` song.
-  - Requires NoteBlockAPI.
-
-
----
-
- ### Spawn locations setup ###
-This game requires a special setup to work. After modifying the minigame file inside the games directory, you must use the following command to add the spawn locations:
-- **/quake (event-name) setuplocations**
-
-After that, you must go to the location that you want to add, and just type "add" on chat. You can add as many locations as you want to, but keep in mind that if there are more players than locations when the game begins, some players are going to be eliminated and will not be able to play.
-When you are finished adding the spawn locations, just type "done" on chat, a json file is going to be created inside the "data" directory.
+time: 20
+tie-break-time: 30
+play-music: false
+music: "music_disc.pigstep"
+is-music-custom: false

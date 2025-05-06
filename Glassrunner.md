@@ -6,6 +6,8 @@ Game arena example (you must ensure that the entrance is near the corner1)
 
 ---
 
+The "difficulty" value is the percentage of blocks that are going to be turned to air blocks the next round, the default value is the recommended value for a better game experience.
+
 **Default gamefile:**
 ```
 enable-random: true

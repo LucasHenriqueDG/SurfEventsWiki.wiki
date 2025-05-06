@@ -2,80 +2,91 @@
 As the name says, this is a race where the players will be mounting horses. When the players spawn, they will automaticaly mount the horses and will not be able to dismount them.
 
 ---
-# Event Configuration Guide
 
-This section provides an overview of the configurable settings for your event system, including locations, messages, prizes, commands, boss bar settings, boolean options, values, music, and other configurations.
+The amount of maximum players is defined by the amount of spawn locations you add for this game.
 
-## Locations
+**Default gamefile:**
 
-- **Lobby**: The location where players will be teleported when using `/event`.
-- **Entrance**: The location where players will be teleported when the event starts. This only applies if `teleport-to-entrance` is set to `true`.
-- **Spectators**: The location where eliminated players will be teleported. This only applies if `spectator-mode` is enabled.
-- **Corner 1**: First corner location of the finish line region.
-- **Corner 2**: Second corner location of the finish line region.
+```
+enable-random: true
+event-type: "horserace"
+display-name: "Horse Race"
+display-icon: "saddle"
+display-description: "Be the first one to cross the finish line\n
+while mounting your horse."
 
-## Messages
 
-- **Display Name**: The name displayed in the `/events` viewer.
-- **Display Icon**: The icon displayed in the `/events` viewer.
-- **Display Description**: The description displayed in the `/events` viewer.
-- **Scoreboard Title**: The title of the sidebar scoreboard.
-- **Join Message**: The message sent to players when they join the event.
-- **Starting Message**: The message sent to players when the event starts.
-- **Announce Message**: The message displayed to players when announcing the event.
-  - **Placeholders:** `%surfevents_current_game%`
-- **Not Enough Horses Message**: Displayed when there are not enough spawn locations for the players.
-- **Title Message**: The title message displayed before starting the event.
+spectator-mode: true
+announcements: 8
+announcement-time: 30
+minimum-players: 2
+skip-to-starting-with: 6
+starting-time-delay: 10
+spectators-maximum-distance: 100
 
-## Boolean Options
+bossbar-message: "%delay% to start the game or %remaining_players% player(s)."
+bossbar-ingame-message: "%delay% to finish the game."
+bossbar-starting-message: "Game will start in %delay% seconds."
+bossbar-color: "BLUE"
+warmup-scoreboard:
+  - "Be the first one to cross"
+  - "the finish line while"
+  - "riding your horse."
+lobby:
+  world: "world"
+  x: 0
+  y: 100
+  z: 0
+  yaw: 90
+  pitch: 0
 
-- **Spectator Mode**: Allows eliminated players to spectate the event.
+spectators:
+  world: "world"
+  x: 0
+  y: 100
+  z: 0
+  yaw: 90
+  pitch: 0
 
-## Values
+announce-message:
+  - "&d[Event] %surfevents_current_game% is going to start soon."
+  - "&d[Event] To join, use /event."
+  - "&d[Event] Reward: 5000 coins."
+  - "&d[Event] This event has PvP &4OFF&d."
 
-- **Announcements**: The number of announcement messages displayed before starting the event.
-- **Announcement Time**: The time interval between each announcement message.
-- **Minimum Players**: The minimum number of players required to start the event.
-- **Skip to Starting With**: Skips to the warmup phase when this player count is reached.
-- **Starting Time Delay**: The duration of the warmup phase.
-- **Time**: The time limit for the event to finish.
-- **Height**: The Y value threshold for eliminating players.
-- **Starting Delay**: The number of seconds to wait before allowing players to ride.
+money-prize: 100.0
+command-prizes:
+  - say %player% won the event!
+command-on-join:
+  - msg %player% You have joined the event, good luck!
+command-on-leave:
+  -
+global-commands-on-announce:
+  -
+global-commands-on-start:
+  -
+global-commands-on-finish:
+  -
+scoreboard-tittle: "&b[HorseRace]"
+                     
+join-message: "[Horse Race] Be the first one to reach the finish line while riding your horse."
+not-enough-horses-message: "[Horse Race] Unfortunately there are no horses available for you to participate. Try joining earlier next time."
+title-message: "Starting in"
+starting-delay: 5
 
-## BossBar Settings
+corner1:
+  world: "world"
+  x: 0
+  y: 100
+  z: 0
+corner2:
+  world: "world"
+  x: 2
+  y: 102
+  z: 2
 
-- **BossBar Message**: The waiting time BossBar message displayed.
-  - **Placeholders:** `%delay%`, `%remaining_players%`
-- **BossBar Starting Message**: The warmup time BossBar message displayed.
-  - **Placeholders:** `%delay%`
-- **BossBar Color**: The color of the BossBar.
-
-## Prize
-
-- **Money Prize**: The amount of money winners will receive.
-
-## Commands
-
-- **Command Prizes**: Commands executed for all winners.
-  - **Placeholders:** `%player%`
-- **Command on Join**: Commands executed for every player that joins the event.
-  - **Placeholders:** `%player%`
-
-## Music Settings
-
-- **Play Music**: Plays a custom song during the event.
-- **Music**: The song that will be played.
-  - If using a custom song, enter the filename from your music directory.
-- **Is Music Custom**: Specifies whether the song is a custom `.nbs` song.
-  - Requires NoteBlockAPI.
-
----
-
----
-
- ### Spawn locations setup ###
-This game requires a special setup to work. After modifying the minigame file inside the games directory, you must use the following command to add the spawn locations:
-- **/horserace (event-name) setuplocations**
-
-After that, you must go to the location that you want to add, and just type "add" on chat. You can add as many locations as you want to, but keep in mind that if there are more players than locations when the game begins, some players are going to be eliminated and will not be able to play.
-When you are finished adding the spawn locations, just type "done" on chat, a json file is going to be created inside the "data" directory.
+time: 90
+height: 0
+play-music: false
+music: "music_disc.stal"
+is-music-custom: false

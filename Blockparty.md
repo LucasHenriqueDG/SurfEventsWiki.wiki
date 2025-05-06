@@ -7,7 +7,7 @@ The time for the players to try to find the sorted block will decrease as the ga
 
 Make sure to setup correctly both corner locations. The other values are optional.
 
-Default gamefile:
+**Default gamefile:**
 
 ```
 enable-random: true

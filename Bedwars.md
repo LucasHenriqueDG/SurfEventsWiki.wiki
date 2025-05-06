@@ -3,6 +3,8 @@ A traditional Bedwars minigame. Here the objective is to destroy the bed of all 
 
 You can check each value description through the In-Game editor.
 
+---
+
 For the event to work, you must ensure that the forge locations, diamond spawn locations, emerald spawn locations and corner locations are all on the same world.
 
 For a good minigame experience, some recommended values are:

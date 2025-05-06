@@ -4,7 +4,9 @@ Two players will be sorted to battle against each other, trying to punch the ene
 
 ---
 
+You can change the "free-for-all" option to choose between a round based event or a free-for-all. If you choose the free-for-all mode, make sure to set the entrance location inside the arena. If you choose the round based system, the entrance location must be outside the pvp area, since this locations is the one the players are going to be teleported after the end of the match if they win.
 
+Make sure to setup a proper value for the "height", since this is going to determine if a player was eliminated or not.
 
 **Default gamefile:**
 ```

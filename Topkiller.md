@@ -3,7 +3,9 @@ This is a pvp minigame, where the players mus try to kill as many players as pos
 
 ---
 
-Default gamefile:
+The maximum amount of allowed players in this event will be based on the amount of spawn locations.
+
+**Default gamefile:**
 ```
 enable-random: true
 event-type: "topkiller"

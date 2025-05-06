@@ -2,89 +2,112 @@
 In this minigame, there will be two teams, red and blue. The players will be sorted between these two teams, and them the game will start. The objective here is to capture the sheep and bring them to your base, which will make your team receive some points based on the sheep color. You can also steal sheep from the enemy's base, and must keep your sheep in yours. The team with the highest score by the end of the game will be the winner.
 
 ---
-# Event Configuration Guide
 
-This section provides an overview of the configurable settings for your event system, including locations, messages, prizes, commands, boss bar settings, boolean options, values, music, and other configurations.
+The recommended number of sheep spawn locations can vary depending on the size of your map, but the most appropriate for most cases would be 2.
 
-## Locations
+The sheep will be considered captured when they are close enough to your team spawn location.
 
-- **Lobby**: The location where players will be teleported when using `/event`.
-- **Entrance**: The location where players will be teleported when the event starts. This only applies if `teleport-to-entrance` is set to `true`.
-- **Spectators**: The location where eliminated players will be teleported. This only applies if `spectator-mode` is enabled.
-- **Entrance 1**: The spawn location of the red team.
-- **Entrance 2**: The spawn location of the blue team.
+**Default gamefile:**
 
-## Messages
+```
+enable-random: true
+event-type: "sheepwars"
+display-name: "SheepWars"
+display-icon: "WHITE_WOOL"
+display-description: "Capture sheep to score points."
 
-- **Display Name**: The name displayed in the `/events` viewer.
-- **Display Icon**: The icon displayed in the `/events` viewer.
-- **Display Description**: The description displayed in the `/events` viewer.
-- **Scoreboard Title**: The title of the sidebar scoreboard.
-- **Join Message**: The message sent to players when they join the event.
-- **Starting Message**: The message sent to players when the event starts.
-- **Announce Message**: The message displayed to players when announcing the event.
-  - **Placeholders:** `%surfevents_current_game%`
-- **Team Full Message**: Displayed when a player tries to join a full team.
-- **Team Selected Message**: Displayed when a player successfully joins a team.
-- **Already in This Team Message**: Displayed when a player attempts to join a team they are already part of.
-- **Team 1 Name**: Name of the RED team.
-- **Team 2 Name**: Name of the BLUE team.
-- **Eliminated to Balance Message**: Displayed when a player is kicked to balance teams (only if `kick-if-uneven` is enabled).
+spectator-mode: true
+announcements: 8
+announcement-time: 30
+minimum-players: 2
+skip-to-starting-with: 6
+starting-time-delay: 10
+spectators-maximum-distance: 100
 
-## Boolean Options
+bossbar-message: "%delay% to start the game or %remaining_players% player(s)."
+bossbar-starting-message: "Game will start in %delay% seconds."
+bossbar-ingame-message: "%delay% to finish the game."
+bossbar-color: "BLUE"
+warmup-scoreboard:
+  - "Capture sheep to score points."
+  - "Some sheep gives your team"
+  - "more points. You can"
+  - "steal sheep from your"
+  - "enemies base."
+enable-team-selection: true
+lobby:
+  world: "world"
+  x: 0
+  y: 100
+  z: 0
+  yaw: 90
+  pitch: 0
 
-- **Spectator Mode**: Allows eliminated players to spectate the event.
-- **Enable Team Selection: Allows the players to select their teams.
-- **Kick If Uneven**: Kicks a player if there is an odd number of participants when the event starts.
+spectators:
+  world: "world"
+  x: 0
+  y: 100
+  z: 0
+  yaw: 90
+  pitch: 0
 
-## Values
+announce-message:
+  - "&d[Event] %surfevents_current_game% is going to start soon."
+  - "&d[Event] To join, use /event."
+  - "&d[Event] Reward: 5000 coins."
+  - "&d[Event] This event has PvP &4OFF&d."
 
-- **Announcements**: The number of announcement messages displayed before starting the event.
-- **Announcement Time**: The time interval between each announcement message.
-- **Minimum Players**: The minimum number of players required to start the event.
-- **Skip to Starting With**: Skips to the warmup phase when this player count is reached.
-- **Starting Time Delay**: The duration of the warmup phase.
-- **Time**: The total event playtime.
-- **Invincible Time**: The duration of invincibility after respawning.
-- **Sheep Spawn Delay**: The delay before spawning the next sheep.
-- **Blue Points**: The number of points awarded for capturing blue sheep (least rare).
-- **Green Points**: The number of points awarded for capturing green sheep (second least rare).
-- **Red Points**: The number of points awarded for capturing red sheep (second most rare).
-- **Purple Points**: The number of points awarded for capturing purple sheep (most rare).
+money-prize: 100.0
+command-prizes:
+  - say %player% won the event!
+command-on-join:
+  - msg %player% You have joined the event, good luck!
+command-on-leave:
+  -
+global-commands-on-announce:
+  -
+global-commands-on-start:
+  -
+global-commands-on-finish:
+  -
+scoreboard-tittle: "&b[SheepWars]"
 
-## BossBar Settings
+entrance1:
+  world: "world"
+  x: 0
+  y: 100
+  z: 0
+  yaw: 90
+  pitch: 0
 
-- **BossBar Message**: The waiting time BossBar message displayed.
-  - **Placeholders:** `%delay%`, `%remaining_players%`
-- **BossBar Starting Message**: The warmup time BossBar message displayed.
-  - **Placeholders:** `%delay%`
-- **BossBar Color**: The color of the BossBar.
+entrance2:
+  world: "world"
+  x: 20
+  y: 100
+  z: 0
+  yaw: 180
+  pitch: 0
 
-## Prize
+join-message: "[SheepWars] Capture sheep to make points. The team with the highest score at the end of the time will be the winner."
+starting-message: "&d[SheepWars] Capture time!"
+team-full-message: "[SheepWars] This team is already full."
+team-selected-message: "[SheepWars] You have selected your team!"
+already-in-this-team: "[SheepWars] you are already in this team!"
+team1-name: "RED"
+team2-name: "BLUE"
+eliminated-to-balance-message: "&cYou were eliminated to balance the teams."
+tie-break-message: "30 extra seconds for the game to end..."
 
-- **Money Prize**: The amount of money winners will receive.
 
-## Commands
-
-- **Command Prizes**: Commands executed for all winners.
-  - **Placeholders:** `%player%`
-- **Command on Join**: Commands executed for every player that joins the event.
-  - **Placeholders:** `%player%`
-
-## Music Settings
-
-- **Play Music**: Plays a custom song during the event.
-- **Music**: The song that will be played.
-  - If using a custom song, enter the filename from your music directory.
-- **Is Music Custom**: Specifies whether the song is a custom `.nbs` song.
-  - Requires NoteBlockAPI.
-
-## Kit ##
-- You can add a special kit for the players to receive during the pvp.
-
----
-
----
-### Setting up the sheep spawn locations ###
-To setup the locations where the sheep are going to spawn, you can use the command:
-- **/sheepwars (event-name) setuplocations**
+time: 120
+invincible-time: 3
+kick-if-uneven: false
+play-music: false
+music: "music_disc.pigstep"
+is-music-custom: false
+sheep-spawn-delay: 20
+blue-points: 1
+green-points: 2
+red-points: 3
+purple-points: 5
+slowness-on-capture: false

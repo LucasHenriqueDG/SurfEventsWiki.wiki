@@ -7,6 +7,10 @@ You can check each value description through the In-Game editor.
 
 For the event to work, you must ensure that the forge locations, diamond spawn locations, emerald spawn locations and corner locations are all on the same world.
 
+The plugin will detect automatically the nearest bed when it is broken for each team. You must ensure that you follow the correct order for the forge locations when you set up them (the correct order is described in the In-Game editor).
+
+If the game reaches its time limit, all the players are going to be teleported to the "deathmatch-spawn" location, and all the beds are going to be considered as broken.
+
 For a good minigame experience, some recommended values are:
 - 2 emerald spawn locations;
 - 4 diamond spawn locations;
@@ -146,6 +150,10 @@ red-team: "&cred"
 blue-team: "&9blue"
 green-team: "&agreen"
 yellow-team: "&eyellow"
+red-team-scoreboard: "&cred"
+blue-team-scoreboard: "&9blue"
+green-team-scoreboard: "&agreen"
+yellow-team-scoreboard: "&eyellow"
 forge-upgrade-name: "Upgrade team forge"
 protection-upgrade-name: "Upgrade team defense"
 sharpness-upgrade-name: "Upgrade team attack"
@@ -159,6 +167,7 @@ weapons-name: "Weapons"
 utils-name: "Utils"
 upgrades-name: "Upgrades"
 tools-name: "Tools"
+foods-name: "Food"
 
 
 forge-locations: []
@@ -167,7 +176,3 @@ emerald-locations: []
 npc-locations: []
 spawn-protection: 5
 respawn-delay: 5
-
-The plugin will detect automatically the nearest bed when it is broken for each team. You must ensure that you follow the correct order for the forge locations when you set up them (the correct order is described in the In-Game editor).
-
-If the game reaches its time limit, all the players are going to be teleported to the "deathmatch-spawn" location, and all the beds are going to be considered as broken.

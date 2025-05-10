@@ -24,7 +24,8 @@ inventory-login-message: "&b[Event] Your inventory was restored from the last ev
 player-inventory-error:  "&b[Surf Events] &cPlayer inventory contains items. Please inform this player to empty their inventory."
 player-not-found: "&b[Surf Events] &cPlayer not found."
 new-event-created: "&b[Surf Events] &fNew &d%event_type% &fevent created with name %event_name%&f. Now you need to edit the game file inside the &a&ogames&r &ffolder."
-next-event-message: "The next event is %event_name%, which will occur at %time%"
+next-event-message: "The next event is %event_name%, which will occur aat %time%"
+same-world-multiverse-message: "&cYou can't join an event while in this world."
 schedule-inventory-title: "Scheduled Events"
 schedule-previous-page: "Previous Page"
 schedule-next-page: "Next Page"
@@ -46,6 +47,8 @@ allow-join-when-full: false
 debug-messages: true
 use-custom-health: false
 health-value: 20.0
+clear-items-on-join: true
+event-list-display-filename: true
 
 
 players-alive-scoreboard: "&3Remaining"
@@ -94,3 +97,11 @@ finishing-phase:
 log-system:
   enabled: true
   delete-after: 7
+
+discord-integration:
+  enabled: false
+  web-hook: "paste-the-url-here"
+  send-starting-message: true
+  starting-message: "%event% event is starting in our server."
+  send-next-event-message: true
+  next-event-message: "A %event% event is going to start in 5 minutes. Make sure to be online to participate!"

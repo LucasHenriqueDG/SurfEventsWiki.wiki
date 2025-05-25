@@ -12,6 +12,7 @@
 games
 * [Bedwars](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/bedwars)
 * [BlockParty](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/blockparty)
+* [Boatrace](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/boatrace)
 * [Bomberman](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/bomberman)
 * [capture](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/capture)
 * [Fight](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/fight)

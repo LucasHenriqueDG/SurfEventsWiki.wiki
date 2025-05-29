@@ -13,7 +13,7 @@ schedule:
   - "event2,13:00,sunday"    #This event will run only at sundays, at 1pm
   - "event3,14:00"           #This event will run everyday, at 2pm
 
-Replace "event1", "event2" and "event3" with the event name of the minigame, and the time with the corresponding time desired.
+Replace "event1", "event2" and "event3" with the event name of the minigame, and the time with the corresponding time desired. You can also set the name as "random" to start a random event.
 
 You can toggle the schedule system using the command **/event schedule**
 

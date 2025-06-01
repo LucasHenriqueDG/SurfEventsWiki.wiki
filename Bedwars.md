@@ -100,6 +100,8 @@ command-on-join:
   - msg %player% You have joined the event, good luck!
 command-on-leave:
   -
+command-on-finish:
+  -
 global-commands-on-announce:
   -
 global-commands-on-start:
@@ -145,6 +147,7 @@ respawning-message: "&c[BedWars] &fRespawning in 5 seconds..."
 music: "music_disc.blocks"
 play-music: false
 is-music-custom: false
+drop-ores: false
 
 red-team: "&cred"
 blue-team: "&9blue"
@@ -176,3 +179,4 @@ emerald-locations: []
 npc-locations: []
 spawn-protection: 5
 respawn-delay: 5
+deathmatch-delay: 120

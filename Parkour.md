@@ -72,6 +72,8 @@ command-on-join:
   - msg %player% You have joined the event, good luck!
 command-on-leave:
   -
+command-on-finish:
+  -
 global-commands-on-announce:
   -
 global-commands-on-start:
@@ -82,6 +84,10 @@ scoreboard-tittle: "&b[Parkour]"
                      
 join-message: "[Parkour] Be the first to reach the sign to win this race."
 starting-message: "§d[Parkour] RUN!"
+update-checkpoint-message: "&aNew checkpoint saved!"
+teleport-checkpoint-message: "&eTeleported to your previous checkpoint."
+checkpoint-item-name: "&bCheckpoint"
+
 
 sign-lines:
   - "[PARKOUR]"
@@ -91,6 +97,7 @@ sign-lines:
 
 eliminate-water: false
 restart-instead-of-eliminate: false
+use-checkpoints: true
 height: 0
 time-limit: 300
 play-music: false

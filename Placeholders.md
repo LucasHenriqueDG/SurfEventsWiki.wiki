@@ -18,7 +18,6 @@
 
 **%surfevents_delay%** - Returns the amount of time remaining to start the event
 
-
 **%surfevents_time%** - Returns the current event playtime (if present)
 
 
@@ -42,3 +41,5 @@
 **%surfevents_day_event_(index)%** - Returns the indexed event name of the day (returns "---" if no event is found). Index starts with zero.
  
 **%surfevents_day_event_time_(index)%** - Returns the indexed event time of the day (returns "---" if no event is found). Index starts with zero.
+
+**%surfevents_starter%** - Placeholder for starter name when the starter is the server.

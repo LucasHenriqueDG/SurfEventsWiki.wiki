@@ -68,6 +68,14 @@ spectators:
   yaw: 90
   pitch: 0
 
+deathmatch-spawn:
+  world: "world"
+  x: 10.0
+  y: 100.0
+  z: 10.0
+  yaw: 90.0
+  pitch: 0.0
+
 announce-message:
   - "&d[Event] %surfevents_current_game% is going to start soon."
   - "&d[Event] To join, use /event."
@@ -80,6 +88,8 @@ command-prizes:
 command-on-join:
   - msg %player% You have joined the event, good luck!
 command-on-leave:
+  -
+command-on-finish:
   -
 global-commands-on-announce:
   -
@@ -117,4 +127,8 @@ time: 300
 play-music: false
 music: "music_disc.pigstep"
 is-music-custom: false
-use-schematic-system: false
+drop-items: true
+generate-on-break: false
+deathmatch-delay: 120
+deathmatch-message: "&c[SkyWars] &4Starting death-match phase in 10 seconds..."
+deathmatch: false

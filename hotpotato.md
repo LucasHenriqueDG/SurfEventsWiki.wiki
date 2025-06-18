@@ -68,6 +68,8 @@ command-on-join:
   - msg %player% You have joined the event, good luck!
 command-on-leave:
   -
+command-on-finish:
+  -
 global-commands-on-announce:
   -
 global-commands-on-start:
@@ -83,6 +85,8 @@ teleport-to-entrance: true
 explosion-delay: 20
 title-message: "Starting in"
 starting-delay: 5
+glowing-duration: 10
+glow-effect: true
 
 music: "music_disc.blocks"
 play-music: false

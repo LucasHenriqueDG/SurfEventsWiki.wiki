@@ -29,8 +29,10 @@ games
 * [speedbuilders](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/speedbuilders)
 * [spleef](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/spleef)
 * [spleeg](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/spleeg)
-* [topkiller](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/topkiller)
 * [sumo](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/sumo)
+* [topkiller](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/topkiller)
+* [tribal](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/tribal)
+
 ---
 Developers Area
 * [API](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/api)

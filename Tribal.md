@@ -108,14 +108,18 @@ corner2:
   z: 20.0
 
 event-type: "tribal"
-join-message: "&c[Tribal] &aDestroy the bed of every team and then kill your enemies."
+join-message: "&c[Tribal] &aDestroy the totem of other team to achieve victory."
 kill-message: "&c[Tribal] &a%killer% &f-> &c%killed%"
 team-eliminated-message: "&c[&cTribal] &f%team% &cwas eliminated."
 winner-team-message: "&c[Tribal] &5%team% &fis the winner."
 building-outside-message: "&c[Tribal] You can't build outside the limits of the arena."
 respawning-message: "&c[Tribal] &fRespawning in 5 seconds..."
-team1-name: "RED"
-team2-name: "BLUE"
+team-full-message: "[Tribal] This team is already full."
+team-selected-message: "[Tribal] You have selected your team!"
+already-in-this-team: "[Tribal] you are already in this team!"
+building-too-close-message: "&c[Tribal] You are not allowed to build here."
+red-team: "RED"
+blue-team: "BLUE"
 totem-blocks:
   - "ANVIL"
   - "OAK_WOOK"
@@ -131,8 +135,8 @@ enable-team-selection: true
 only-axes: true
 spinning-totem: true
 
-red-team-scoreboard: "&cred"
-blue-team-scoreboard: "&9blue"
+red-team-scoreboard: "red"
+blue-team-scoreboard: "blue"
 
 spawn-protection: 5
 maximum-players: 16

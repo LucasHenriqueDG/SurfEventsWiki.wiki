@@ -21,6 +21,7 @@ Here is a list of available command on the plugin, and their description:
 - **/event kick (player-name)**: Kick the player from the current event.
 - **/event schedule**: Toggles the schedule system on and off 
 - **/event stats**: Used to check quickly some statistics about a player, or to add/remove wins for them. 
+- **/event forcewin (player-name)**: Command used to force an event to finish with a specific winner.
 ## Specific commands for each minigame ##
 
 Some minigames require a special setup, to configurate their spawn locations, items, etc. These minigames are **fight, frog, horserace, quake, skywars, speedbuilders and topkiller**.

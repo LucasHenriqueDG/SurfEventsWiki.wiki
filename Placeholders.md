@@ -16,6 +16,8 @@
 
 **%surfevents_total_players%** - Returns the total amount of players when the game started. You can use it to give rewards based on the amount of players, for example.
 
+**%surfevents_remaining_to_start%** - Returns the amount of players that still need to join to start the event. Return 0 if the amount is already reached or higher.
+
 **%surfevents_delay%** - Returns the amount of time remaining to start the event
 
 **%surfevents_time%** - Returns the current event playtime (if present)

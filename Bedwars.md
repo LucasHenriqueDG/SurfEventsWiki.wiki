@@ -144,10 +144,16 @@ attack-upgrade-message: "&c[BedWars] &f%player% &aupgraded the attack level!"
 efficiency-upgrade-message: "&c[BedWars] &f%player% &aupgraded the efficiency level!"
 deathmatch-message: "&c[BedWars] &4Starting death-match phase in 10 seconds..."
 respawning-message: "&c[BedWars] &fRespawning in 5 seconds..."
+team-full-message: "&c[BedWars] This team is already full."
+team-selected-message: "&c[BedWars] You have selected your team!"
+already-in-this-team: "&c[BedWars] you are already in this team!"
 music: "music_disc.blocks"
 play-music: false
 is-music-custom: false
 drop-ores: false
+limit-players: false
+enable-team-selection: true
+
 
 red-team: "&cred"
 blue-team: "&9blue"
@@ -178,5 +184,6 @@ diamond-locations: []
 emerald-locations: []
 npc-locations: []
 spawn-protection: 5
+maximum-players: 16
 respawn-delay: 5
 deathmatch-delay: 120

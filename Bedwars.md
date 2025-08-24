@@ -16,7 +16,7 @@ For a good minigame experience, some recommended values are:
 - 4 diamond spawn locations;
 - 900 seconds of game time;
 
-The forge locations amount must be 4.
+The forge locations amount must be 4 (but you can add more than 1 per team if you want).
 
 **Default gamefile:**
 

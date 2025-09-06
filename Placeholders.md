@@ -45,3 +45,5 @@
 **%surfevents_day_event_time_(index)%** - Returns the indexed event time of the day (returns "---" if no event is found). Index starts with zero.
 
 **%surfevents_starter%** - Placeholder for starter name when the starter is the server.
+
+**%surfevents_current_team%** - Return the player's current team if it's a team based event.

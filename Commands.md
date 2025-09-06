@@ -23,3 +23,4 @@ Here is a list of available command on the plugin, and their description:
 - **/event stats**: Used to check quickly some statistics about a player, or to add/remove wins for them. 
 - **/event forcewin (player-name)**: Command used to force an event to finish with a specific winner.
 - **/event restoremap (event-name)**: Command used to restore the saved map for the specified event if some error happened. 
+- **/team (message)**: Send a message to your teammates in the event.

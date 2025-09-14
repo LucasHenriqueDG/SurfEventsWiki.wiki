@@ -7,6 +7,12 @@ The time for the players to try to find the sorted block will decrease as the ga
 
 Make sure to setup correctly both corner locations and adapt the other locations like lobby and entrance. The other values are optional.
 
+---
+
+If you want to use the schematics system, make sure to save the schematics that you are using at the lowest corner location of the schematic (with the lowest x and z values).
+
+---
+
 **Default gamefile:**
 
 ```

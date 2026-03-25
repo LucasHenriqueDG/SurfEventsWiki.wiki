@@ -14,11 +14,11 @@ Make sure to follow the steps correctly, since **some minigames have some specia
 
 ## About the plugin ##
 
-SurfEvents is meant to be a fun addon for your survival server, it is not supposed to be plugin for a minigames only server (although you can use for it) since it only run one minigame per time.
+SurfEvents is meant to be a fun addon for your survival server, it is not supposed to be plugin for a minigames only server (although you can use for it).
 
-The minigames vary from more simple ones (like parkour and spleeg) to more complex (bomberman, speedbuilders). The main goal is not to have 15 highly complex minigames, but to add some fun minigames into your survival server.
+The minigames vary from more simple ones (like parkour and spleeg) to more complex (bomberman, speedbuilders). The main goal is not to have highly complex minigames, but to add some fun minigames into your survival server.
 
-In future updates, new minigames can and probably are going to be implemented, as well as new other features.
+In future updates, new minigames can, and probably will be implemented, as well as new other features.
 
 **The Premium version is currently available on:**
 

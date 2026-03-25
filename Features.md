@@ -32,14 +32,6 @@ You can give players rewards at the end of each minigame.
 
 ---
 
-## PlaceholderAPI support ##
-
-- %surfevents_current_game%: Displays the current game display name
-- %surfevents_players_playing%: Displays the current game total amount of players playing
-
-
----
-
 ## NoteBlockAPI support ##
 
 

@@ -1,4 +1,4 @@
-`
+```
 messages:
   no-permission: "You don't have permission to do that."
   no-permission-join: "You don't have permission to join the event."
@@ -124,4 +124,4 @@ discord-integration:
   starting-message: "%event% event is starting in our server."
   send-next-event-message: true
   next-event-message: "A %event% event is going to start in 5 minutes. Make sure to be online to participate!"
-`
+```

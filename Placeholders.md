@@ -1,6 +1,6 @@
-**%surfevents\_\<gameID)\>\_running%** - Returns true if the game is running.
+**%surfevents\_\<gameID\>\_running%** - Returns true if the game is running.
 
-**%surfevents\_\<gameID)\>\_players%** - Returns the total amount of players playing that game.
+**%surfevents\_\<gameID\>\_players%** - Returns the total amount of players playing that game.
 
 **%surfevents\_\<gameID\>\_spectators%** - Returns the total amount of players spectating that game.
 

@@ -4,6 +4,6 @@
 
 **%surfevents_(gameID)_spectators%** - Returns the total amount of players spectating that game.
 
-**%surfevents_(gameID)_isplaying_(playerName)%** - Returns true if the player is playing that specific game.
+%surfevents\_(gameID)\_isplaying\_(playerName)% - Returns true if the player is playing that specific game.
 
 **%surfevents_(gameID)_team_(playerName)%** - Returns the player's team display name.

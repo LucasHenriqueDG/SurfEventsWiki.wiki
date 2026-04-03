@@ -1,3 +1,7 @@
+**%surfevents\_\<gameID\>\_starting-amount%** - Returns the amount of players required for the event to start.
+
+**%surfevents\_\<gameID\>\_initializing-amount%** - Returns the amount of players required for the event to initialize.
+
 **%surfevents\_\<gameID\>\_running%** - Returns true if the game is running.
 
 **%surfevents\_\<gameID\>\_players%** - Returns the total amount of players playing that game.
@@ -7,3 +11,5 @@
 **%surfevents\_\<gameID\>\_isplaying\_\<playerName\>%** - Returns true if the player is playing that specific game.
 
 **%surfevents\_\<gameID\>\_team\_\<playerName\>%** - Returns the player's team display name.
+
+**%surfevents\_\<gameID\>\_display-name%** - Returns the name of the event (the display-name option from the config).

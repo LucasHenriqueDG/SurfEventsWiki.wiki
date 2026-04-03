@@ -13,3 +13,5 @@
 **%surfevents\_\<gameID\>\_team\_\<playerName\>%** - Returns the player's team display name.
 
 **%surfevents\_\<gameID\>\_display-name%** - Returns the name of the event (the display-name option from the config).
+
+**%surfevents\_\<gameID\>\_status%** - Return the game current status.

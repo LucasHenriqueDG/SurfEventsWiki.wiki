@@ -15,3 +15,7 @@
 **%surfevents\_\<gameID\>\_display-name%** - Returns the name of the event (the display-name option from the config).
 
 **%surfevents\_\<gameID\>\_status%** - Return the game current status.
+
+**%surfevents_next-event-name%** - Return next event's name.
+
+**%surfevents_next-event-time%** - Return next event's time.

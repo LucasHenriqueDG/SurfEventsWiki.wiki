@@ -19,3 +19,5 @@
 **%surfevents_next-event-name%** - Return next event's name.
 
 **%surfevents_next-event-time%** - Return next event's time.
+
+**%surfevents_wins%** - Returns the player total amount of wins.

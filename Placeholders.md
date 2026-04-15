@@ -24,10 +24,10 @@
 
 **%surfevents_total-plays%** - Returns the player total amount of events participated.
 
-**%surfevents_type-plays_<type-name>%** - Returns the player total amount of events participated for a specific type.
+**%surfevents_type-plays_\<type-name\>%** - Returns the player total amount of events participated for a specific type.
 
-**%surfevents_type-wins_<type-name>%** - Returns the player total amount of wins for an specific event type.
+**%surfevents_type-wins_\<type-name\>%** - Returns the player total amount of wins for an specific event type.
 
-**%surfevents_game-plays_<game-name>%** - Returns the player total amount of events participated for a specific game.
+**%surfevents_game-plays_\<game-name\>%** - Returns the player total amount of events participated for a specific game.
 
-**%surfevents_game-wins_<game-name>%** - Returns the player total amount of wins for a specific event.
+**%surfevents_game-wins_\<game-name\>%** - Returns the player total amount of wins for a specific event.

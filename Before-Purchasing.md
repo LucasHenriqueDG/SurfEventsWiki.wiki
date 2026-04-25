@@ -1,7 +1,9 @@
 ## Payment
 
 
-If you don't have a PayPal account, you can try purchasing the plugin on [Polymart](https://polymart.org/resource/surfevents.6860), using Stripe.
+Unfortunately, voxelshop (previously known as polymart) is not fully functional yet for sellers from other countries, so the plugin will only be sold at spigot for now.
+
+Se você for do Brasil e estiver com dificuldades na compra do plugin utilizando PayPal, acesse o [discord ](https://discord.com/invite/awNnacmnds) para que você possa realizar o pagamento via PIX, e assim ter acesso ao plugin.
 ---
 
 ## Version support

@@ -1,7 +1,5 @@
-## Payment
 
-
-Unfortunately, voxelshop (previously known as polymart) is not fully functional yet for sellers from other countries, so the plugin will only be sold at spigot for now.
+You can buy the plugin on BuiltByBit as well: Click [Here](https://builtbybit.com/resources/surfevents.112569/)
 
 Se você for do Brasil e estiver com dificuldades na compra do plugin utilizando PayPal, acesse o [discord ](https://discord.com/invite/awNnacmnds) para que você possa realizar o pagamento via PIX, e assim ter acesso ao plugin.
 ---

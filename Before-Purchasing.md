@@ -1,11 +1,22 @@
-
-You can buy the plugin on BuiltByBit as well: Click [Here](https://builtbybit.com/resources/surfevents.112569/)
-
-Se você for do Brasil e estiver com dificuldades na compra do plugin utilizando PayPal, acesse o [discord ](https://discord.com/invite/awNnacmnds) para que você possa realizar o pagamento via PIX, e assim ter acesso ao plugin.
 ---
 
-## Version support
+# 🛒 **BUY THE PLUGIN**
 
-The plugin was made for **1.21** and above. I have tested the plugin on **1.20.1** and it is working fine, if you intend to use the plugin on some 1.20.x version and find any bugs please report it to me on my discord.
+### **Official Store**
 
-For now, I do not plan on supporting the plugin for older versions.
+👉 **[[Get SurfEvents on BuiltByBit](https://builtbybit.com/resources/surfevents.112569/)]** 👈
+
+---
+
+### 🇧🇷 **Pagamento via PIX (Brasil)**
+
+Se você mora no Brasil e está enfrentando dificuldades para realizar a compra via PayPal, entre no nosso **[[servidor no Discord](https://discord.com/invite/awNnacmnds)]** para adquirir o plugin diretamente via **PIX**.
+
+---
+
+## ⚡ **Version Support**
+
+* **Supported Versions:** Built natively for **26.1**
+* **Backward Compatibility:** Tested and functional on **1.21.+**
+
+> **Note:** If you run the plugin on a 1.20.x version and encounter any issues, please report them on our Discord server. Older legacy versions (1.19 and below) are not currently planned for support.

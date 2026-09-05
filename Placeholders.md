@@ -12,6 +12,10 @@
 
 **%surfevents_isplaying%** - Returns true if the player is playing any game.
 
+**%surfevents_playing-name%** - Return the name of the game that the player is playing.
+
+**%surfevents_playing-type%** - Return the type of the game that the player is playing.
+
 **%surfevents\_\<gameID\>\_team\_\<playerName\>%** - Returns the player's team display name.
 
 **%surfevents\_\<gameID\>\_display-name%** - Returns the name of the event (the display-name option from the config).

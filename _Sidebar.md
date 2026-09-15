@@ -22,6 +22,7 @@ games
 * [hotpotato](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/hotpotato)
 * [paintball](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/paintball)
 * [parkour](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/parkour)
+* [paintpanic](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/paintpanic)
 * [quake](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/quake)
 * [runner](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/runner)
 * [skywars](https://github.com/LucasHenriqueDG/SurfEventsWiki/wiki/skywars)
